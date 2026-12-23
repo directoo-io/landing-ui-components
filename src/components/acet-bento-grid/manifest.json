@@ -1,0 +1,40 @@
+{
+  "id": "acet-bento-grid",
+  "name": "Bento Grid Showcase",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Asymmetric Bento Grid built for signature dishes, spaces, or features.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["title"],
+    "properties": {
+      "label": { "type": "string", "title": "Eyebrow Label" },
+      "title": { "type": "string", "title": "Title" },
+      "subtitle": { "type": "string", "format": "textarea", "title": "Subtitle" },
+      "items": {
+        "type": "array",
+        "title": "Bento Items",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string", "title": "Title" },
+            "description": { "type": "string", "format": "textarea", "title": "Description" },
+            "badge": { "type": "string", "title": "Badge" },
+            "image": { "type": "string", "format": "image", "title": "Image URL" }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "label": "Featured Collection",
+    "title": "Explore our signature highlights",
+    "subtitle": "Asymmetric Bento Grid built for dishes, spaces, or features.",
+    "items": [
+      { "title": "Chef's Tasting Platter", "description": "Curated seasonal starters.", "badge": "Chef Pick", "image": "" },
+      { "title": "Wood-Fired Classics", "description": "Baked fresh at 450°C.", "badge": "Popular", "image": "" },
+      { "title": "Craft Beverages", "description": "House-infused botanicals.", "badge": "New", "image": "" }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "magic-shimmer-cta",
+  "name": "Shimmer CTA Section",
+  "version": "1.0.0",
+  "category": "widget",
+  "entry": "magic-shimmer-cta/1.0.0/index.js",
+  "description": "Centered high-contrast call-to-action with shimmer button.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "title",
+      "ctaText"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "subtitle": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Subtitle"
+      },
+      "ctaText": {
+        "type": "string",
+        "title": "CTA Text"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Direct Ordering",
+    "title": "Ready for your next table?",
+    "subtitle": "Reserve a table or order directly from our kitchen with zero middleman markup.",
+    "ctaText": "Order Now",
+    "ctaUrl": "#menu"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "acet-moving-cards",
+  "name": "Infinite Moving Testimonials",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "acet-moving-cards/1.0.0/index.js",
+  "description": "Smooth infinite marquee of 5-star guest reviews.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "title"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "title": "Label"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "items": {
+        "type": "array",
+        "title": "Testimonials",
+        "items": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "format": "textarea",
+              "title": "Quote"
+            },
+            "author": {
+              "type": "string",
+              "title": "Author"
+            },
+            "role": {
+              "type": "string",
+              "title": "Role / Source"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "label": "Guest Voices",
+    "title": "Loved by our community",
+    "items": [
+      {
+        "text": "Incredible ambience and unforgettable flavours.",
+        "author": "Aarav K.",
+        "role": "Regular Guest"
+      },
+      {
+        "text": "Fast direct ordering and warm hospitality every time.",
+        "author": "Meera S.",
+        "role": "Google Reviewer"
+      }
+    ]
+  }
+}

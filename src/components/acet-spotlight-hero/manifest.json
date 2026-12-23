@@ -1,0 +1,28 @@
+{
+  "id": "acet-spotlight-hero",
+  "name": "Spotlight Grid Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "index.tsx",
+  "description": "Aceternity-style dark grid hero with radial spotlight and shimmer CTA button.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["headline"],
+    "properties": {
+      "eyebrow": { "type": "string", "title": "Eyebrow" },
+      "headline": { "type": "string", "title": "Headline" },
+      "subline": { "type": "string", "format": "textarea", "title": "Subline" },
+      "ctaText": { "type": "string", "title": "CTA Text" },
+      "ctaUrl": { "type": "string", "format": "uri", "title": "CTA URL" },
+      "heroImage": { "type": "string", "format": "image", "title": "Hero Image URL" }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Spotlight Hero",
+    "headline": "Crafted for memorable dining moments.",
+    "subline": "Experience chef-curated flavours, warm hospitality, and effortless direct ordering.",
+    "ctaText": "Order Now",
+    "ctaUrl": "#menu",
+    "heroImage": ""
+  }
+}

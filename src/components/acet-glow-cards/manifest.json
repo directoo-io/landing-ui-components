@@ -1,0 +1,37 @@
+{
+  "id": "acet-glow-cards",
+  "name": "Glowing Feature Cards",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Responsive glowing hover cards for highlights or value propositions.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["title"],
+    "properties": {
+      "label": { "type": "string", "title": "Label" },
+      "title": { "type": "string", "title": "Title" },
+      "cards": {
+        "type": "array",
+        "title": "Cards",
+        "items": {
+          "type": "object",
+          "properties": {
+            "icon": { "type": "string", "title": "Icon / Emoji" },
+            "title": { "type": "string", "title": "Title" },
+            "description": { "type": "string", "format": "textarea", "title": "Description" }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "label": "Why Choose Us",
+    "title": "Built with precision & care",
+    "cards": [
+      { "icon": "🔥", "title": "Freshly Prepared", "description": "Cooked to order with authentic local ingredients." },
+      { "icon": "⚡", "title": "Direct Ordering", "description": "Zero third-party commission markups." },
+      { "icon": "✨", "title": "Warm Hospitality", "description": "Curated dining spaces for every occasion." }
+    ]
+  }
+}

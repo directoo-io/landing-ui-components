@@ -1,0 +1,50 @@
+{
+  "id": "magic-number-ticker",
+  "name": "Number Ticker Stats",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "magic-number-ticker/1.0.0/index.js",
+  "description": "High-contrast stat counters for ratings, guests, dishes, and delivery speed.",
+  "propsSchema": {
+    "type": "object",
+    "properties": {
+      "stats": {
+        "type": "array",
+        "title": "Stat Items",
+        "items": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "title": "Value"
+            },
+            "label": {
+              "type": "string",
+              "title": "Label"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "stats": [
+      {
+        "value": "4.8★",
+        "label": "Google Rating"
+      },
+      {
+        "value": "1,200+",
+        "label": "Happy Guests"
+      },
+      {
+        "value": "45+",
+        "label": "Signature Dishes"
+      },
+      {
+        "value": "30 Min",
+        "label": "Direct Delivery"
+      }
+    ]
+  }
+}

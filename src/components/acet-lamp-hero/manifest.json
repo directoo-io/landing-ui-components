@@ -1,0 +1,26 @@
+{
+  "id": "acet-lamp-hero",
+  "name": "Lamp Effect Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "index.tsx",
+  "description": "Centered hero illuminated by a glowing overhead conic lamp beam.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["headline"],
+    "properties": {
+      "eyebrow": { "type": "string", "title": "Eyebrow" },
+      "headline": { "type": "string", "title": "Headline" },
+      "subline": { "type": "string", "format": "textarea", "title": "Subline" },
+      "ctaText": { "type": "string", "title": "CTA Text" },
+      "ctaUrl": { "type": "string", "format": "uri", "title": "CTA URL" }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Signature Experience",
+    "headline": "Dining under a warm spotlight.",
+    "subline": "Bold flavours, open-air rooftop seating, and handcrafted plates made fresh to order.",
+    "ctaText": "Order Now",
+    "ctaUrl": "#menu"
+  }
+}

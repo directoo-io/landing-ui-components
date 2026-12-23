@@ -1,0 +1,60 @@
+{
+  "id": "acet-3d-gallery",
+  "name": "3D Perspective Gallery",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "acet-3d-gallery/1.0.0/index.js",
+  "description": "3D perspective tilt gallery cards for ambience, interior, and dish photography.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "title"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "title": "Label"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "items": {
+        "type": "array",
+        "title": "Gallery Items",
+        "items": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "title": "Caption"
+            },
+            "image": {
+              "type": "string",
+              "format": "image",
+              "title": "Image URL"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "label": "Our Space",
+    "title": "3D Perspective Gallery",
+    "items": [
+      {
+        "label": "Main Dining Hall",
+        "image": ""
+      },
+      {
+        "label": "Open Kitchen",
+        "image": ""
+      },
+      {
+        "label": "Private Lounge",
+        "image": ""
+      }
+    ]
+  }
+}

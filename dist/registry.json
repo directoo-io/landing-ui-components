@@ -1,6 +1,417 @@
 {
-  "generatedAt": "2026-12-23T07:43:06.604Z",
+  "generatedAt": "2026-12-23T08:06:17.261Z",
   "components": [
+    {
+      "id": "acet-3d-gallery",
+      "name": "3D Perspective Gallery",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "acet-3d-gallery/1.0.0/index.js",
+      "description": "3D perspective tilt gallery cards for ambience, interior, and dish photography.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "items": {
+            "type": "array",
+            "title": "Gallery Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "title": "Caption"
+                },
+                "image": {
+                  "type": "string",
+                  "format": "image",
+                  "title": "Image URL"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Our Space",
+        "title": "3D Perspective Gallery",
+        "items": [
+          {
+            "label": "Main Dining Hall",
+            "image": ""
+          },
+          {
+            "label": "Open Kitchen",
+            "image": ""
+          },
+          {
+            "label": "Private Lounge",
+            "image": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "acet-aurora-hero",
+      "name": "Aurora Gradient Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "acet-aurora-hero/1.0.0/index.js",
+      "description": "Atmospheric drifting aurora gradient hero.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Rooftop & Kitchen",
+        "headline": "Evenings lit by aurora & flavour.",
+        "subline": "From wood-fired pizzas and Asian wok classics to freshly brewed coffee under the stars.",
+        "ctaText": "Explore Menu",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "acet-bento-grid",
+      "name": "Bento Grid Showcase",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "acet-bento-grid/1.0.0/index.js",
+      "description": "Asymmetric Bento Grid built for signature dishes, spaces, or features.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Eyebrow Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "subtitle": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Bento Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "badge": {
+                  "type": "string",
+                  "title": "Badge"
+                },
+                "image": {
+                  "type": "string",
+                  "format": "image",
+                  "title": "Image URL"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Featured Collection",
+        "title": "Explore our signature highlights",
+        "subtitle": "Asymmetric Bento Grid built for dishes, spaces, or features.",
+        "items": [
+          {
+            "title": "Chef's Tasting Platter",
+            "description": "Curated seasonal starters.",
+            "badge": "Chef Pick",
+            "image": ""
+          },
+          {
+            "title": "Wood-Fired Classics",
+            "description": "Baked fresh at 450°C.",
+            "badge": "Popular",
+            "image": ""
+          },
+          {
+            "title": "Craft Beverages",
+            "description": "House-infused botanicals.",
+            "badge": "New",
+            "image": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "acet-glow-cards",
+      "name": "Glowing Feature Cards",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "acet-glow-cards/1.0.0/index.js",
+      "description": "Responsive glowing hover cards for highlights or value propositions.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon / Emoji"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Built with precision & care",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Freshly Prepared",
+            "description": "Cooked to order with authentic local ingredients."
+          },
+          {
+            "icon": "⚡",
+            "title": "Direct Ordering",
+            "description": "Zero third-party commission markups."
+          },
+          {
+            "icon": "✨",
+            "title": "Warm Hospitality",
+            "description": "Curated dining spaces for every occasion."
+          }
+        ]
+      }
+    },
+    {
+      "id": "acet-lamp-hero",
+      "name": "Lamp Effect Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "acet-lamp-hero/1.0.0/index.js",
+      "description": "Centered hero illuminated by a glowing overhead conic lamp beam.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Signature Experience",
+        "headline": "Dining under a warm spotlight.",
+        "subline": "Bold flavours, open-air rooftop seating, and handcrafted plates made fresh to order.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "acet-moving-cards",
+      "name": "Infinite Moving Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "acet-moving-cards/1.0.0/index.js",
+      "description": "Smooth infinite marquee of 5-star guest reviews.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "items": {
+            "type": "array",
+            "title": "Testimonials",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role / Source"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Guest Voices",
+        "title": "Loved by our community",
+        "items": [
+          {
+            "text": "Incredible ambience and unforgettable flavours.",
+            "author": "Aarav K.",
+            "role": "Regular Guest"
+          },
+          {
+            "text": "Fast direct ordering and warm hospitality every time.",
+            "author": "Meera S.",
+            "role": "Google Reviewer"
+          }
+        ]
+      }
+    },
+    {
+      "id": "acet-spotlight-hero",
+      "name": "Spotlight Grid Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "acet-spotlight-hero/1.0.0/index.js",
+      "description": "Aceternity-style dark grid hero with radial spotlight and shimmer CTA button.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Spotlight Hero",
+        "headline": "Crafted for memorable dining moments.",
+        "subline": "Experience chef-curated flavours, warm hospitality, and effortless direct ordering.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
     {
       "id": "cta-banner",
       "name": "Reservation CTA Banner",
@@ -90,6 +501,147 @@
         "ctaLabel": "Explore Menu",
         "ctaUrl": "#menu",
         "imageUrl": ""
+      }
+    },
+    {
+      "id": "magic-border-beam",
+      "name": "Border Beam Spotlight",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "magic-border-beam/1.0.0/index.js",
+      "description": "Animated gradient border beam spotlighting your signature offer or promise.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "subtitle": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subtitle"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Chef Showcase",
+        "title": "Crafted with zero shortcuts",
+        "subtitle": "Animated gradient border beam spotlighting your signature offer, chef promise, or flagship dish.",
+        "ctaText": "Order Direct",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "magic-number-ticker",
+      "name": "Number Ticker Stats",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "magic-number-ticker/1.0.0/index.js",
+      "description": "High-contrast stat counters for ratings, guests, dishes, and delivery speed.",
+      "propsSchema": {
+        "type": "object",
+        "properties": {
+          "stats": {
+            "type": "array",
+            "title": "Stat Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "string",
+                  "title": "Value"
+                },
+                "label": {
+                  "type": "string",
+                  "title": "Label"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "stats": [
+          {
+            "value": "4.8★",
+            "label": "Google Rating"
+          },
+          {
+            "value": "1,200+",
+            "label": "Happy Guests"
+          },
+          {
+            "value": "45+",
+            "label": "Signature Dishes"
+          },
+          {
+            "value": "30 Min",
+            "label": "Direct Delivery"
+          }
+        ]
+      }
+    },
+    {
+      "id": "magic-shimmer-cta",
+      "name": "Shimmer CTA Section",
+      "version": "1.0.0",
+      "category": "widget",
+      "entry": "magic-shimmer-cta/1.0.0/index.js",
+      "description": "Centered high-contrast call-to-action with shimmer button.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title",
+          "ctaText"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "subtitle": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subtitle"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Direct Ordering",
+        "title": "Ready for your next table?",
+        "subtitle": "Reserve a table or order directly from our kitchen with zero middleman markup.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu"
       }
     },
     {

@@ -1,0 +1,26 @@
+{
+  "id": "magic-border-beam",
+  "name": "Border Beam Spotlight",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Animated gradient border beam spotlighting your signature offer or promise.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["title"],
+    "properties": {
+      "label": { "type": "string", "title": "Label" },
+      "title": { "type": "string", "title": "Title" },
+      "subtitle": { "type": "string", "format": "textarea", "title": "Subtitle" },
+      "ctaText": { "type": "string", "title": "CTA Text" },
+      "ctaUrl": { "type": "string", "format": "uri", "title": "CTA URL" }
+    }
+  },
+  "defaultProps": {
+    "label": "Chef Showcase",
+    "title": "Crafted with zero shortcuts",
+    "subtitle": "Animated gradient border beam spotlighting your signature offer, chef promise, or flagship dish.",
+    "ctaText": "Order Direct",
+    "ctaUrl": "#menu"
+  }
+}
