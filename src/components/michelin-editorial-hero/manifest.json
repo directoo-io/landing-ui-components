@@ -1,0 +1,34 @@
+{
+  "id": "michelin-editorial-hero",
+  "name": "Michelin Editorial Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "index.tsx",
+  "description": "Awwwards-inspired fine dining hero with corner coordinates, poetic serif headline, and reservation CTA.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["headline"],
+    "properties": {
+      "coordinates": { "type": "string", "title": "Location Coordinates" },
+      "hours": { "type": "string", "title": "Service Hours" },
+      "eyebrow": { "type": "string", "title": "Accolade / Eyebrow" },
+      "headline": { "type": "string", "title": "Poetic Headline" },
+      "subline": { "type": "string", "format": "textarea", "title": "Philosophy / Subline" },
+      "primaryCta": { "type": "string", "title": "Primary CTA" },
+      "primaryUrl": { "type": "string", "format": "uri", "title": "Primary URL" },
+      "secondaryCta": { "type": "string", "title": "Secondary CTA" },
+      "secondaryUrl": { "type": "string", "format": "uri", "title": "Secondary URL" }
+    }
+  },
+  "defaultProps": {
+    "coordinates": "18.3382° N, 84.1225° E · COASTAL KITCHEN",
+    "hours": "TUE – SUN · 18:30 – 23:00",
+    "eyebrow": "2026 CULINARY SELECTION",
+    "headline": "An Ode to the Coast & Fire.",
+    "subline": "A twelve-course seasonal tasting menu celebrating heirloom spices, open-hearth embers, and line-caught coastal harvest.",
+    "primaryCta": "Reserve a Table",
+    "primaryUrl": "/book-table",
+    "secondaryCta": "Explore Tasting Menu",
+    "secondaryUrl": "#tasting-menu"
+  }
+}

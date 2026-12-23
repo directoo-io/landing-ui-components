@@ -1,0 +1,57 @@
+{
+  "id": "chefs-table-story",
+  "name": "Chef's Table & Accolades",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "chefs-table-story/1.0.0/index.js",
+  "description": "Asymmetric fine-dining chef philosophy, pull-quote, and private dining inquiry block.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading",
+      "quote"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "quote": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Chef Quote"
+      },
+      "chefName": {
+        "type": "string",
+        "title": "Chef Name & Title"
+      },
+      "story": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Story"
+      },
+      "ctaLabel": {
+        "type": "string",
+        "title": "Private Dining CTA"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "The Chef's Philosophy",
+    "heading": "Every spice has a memory.",
+    "quote": "We do not reinvent tradition — we listen closely to the fishermen, farmers, and embers that shaped our coast.",
+    "chefName": "Chef Raghavendra Rao · Culinary Director",
+    "story": "Seatings at the 8-guest Chef's Counter include direct interaction with our open-fire kitchen and custom cellar pairings.",
+    "ctaLabel": "Inquire for Private Dining",
+    "ctaUrl": "/book-table"
+  }
+}

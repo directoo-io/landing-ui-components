@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T08:06:17.261Z",
+  "generatedAt": "2026-12-23T11:13:51.244Z",
   "components": [
     {
       "id": "acet-3d-gallery",
@@ -413,6 +413,63 @@
       }
     },
     {
+      "id": "chefs-table-story",
+      "name": "Chef's Table & Accolades",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "chefs-table-story/1.0.0/index.js",
+      "description": "Asymmetric fine-dining chef philosophy, pull-quote, and private dining inquiry block.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading",
+          "quote"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "quote": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Chef Quote"
+          },
+          "chefName": {
+            "type": "string",
+            "title": "Chef Name & Title"
+          },
+          "story": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Story"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "Private Dining CTA"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "The Chef's Philosophy",
+        "heading": "Every spice has a memory.",
+        "quote": "We do not reinvent tradition — we listen closely to the fishermen, farmers, and embers that shaped our coast.",
+        "chefName": "Chef Raghavendra Rao · Culinary Director",
+        "story": "Seatings at the 8-guest Chef's Counter include direct interaction with our open-fire kitchen and custom cellar pairings.",
+        "ctaLabel": "Inquire for Private Dining",
+        "ctaUrl": "/book-table"
+      }
+    },
+    {
       "id": "cta-banner",
       "name": "Reservation CTA Banner",
       "version": "1.0.0",
@@ -707,6 +764,162 @@
             "title": "Ragi Sangati & Natukodi",
             "description": "Traditional wholesome pairing.",
             "price": "₹340"
+          }
+        ]
+      }
+    },
+    {
+      "id": "michelin-editorial-hero",
+      "name": "Michelin Editorial Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "michelin-editorial-hero/1.0.0/index.js",
+      "description": "Awwwards-inspired fine dining hero with corner coordinates, poetic serif headline, and reservation CTA.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "coordinates": {
+            "type": "string",
+            "title": "Location Coordinates"
+          },
+          "hours": {
+            "type": "string",
+            "title": "Service Hours"
+          },
+          "eyebrow": {
+            "type": "string",
+            "title": "Accolade / Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Poetic Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Philosophy / Subline"
+          },
+          "primaryCta": {
+            "type": "string",
+            "title": "Primary CTA"
+          },
+          "primaryUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Primary URL"
+          },
+          "secondaryCta": {
+            "type": "string",
+            "title": "Secondary CTA"
+          },
+          "secondaryUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Secondary URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "coordinates": "18.3382° N, 84.1225° E · COASTAL KITCHEN",
+        "hours": "TUE – SUN · 18:30 – 23:00",
+        "eyebrow": "2026 CULINARY SELECTION",
+        "headline": "An Ode to the Coast & Fire.",
+        "subline": "A twelve-course seasonal tasting menu celebrating heirloom spices, open-hearth embers, and line-caught coastal harvest.",
+        "primaryCta": "Reserve a Table",
+        "primaryUrl": "/book-table",
+        "secondaryCta": "Explore Tasting Menu",
+        "secondaryUrl": "#tasting-menu"
+      }
+    },
+    {
+      "id": "tasting-menu-courses",
+      "name": "Interactive Tasting Menu",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "tasting-menu-courses/1.0.0/index.js",
+      "description": "Fine-dining course chapter cards with live Wine Pairing toggle and sommelier notes.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "heading": {
+            "type": "string",
+            "title": "Section Title"
+          },
+          "basePrice": {
+            "type": "string",
+            "title": "Tasting Price"
+          },
+          "pairingPrice": {
+            "type": "string",
+            "title": "With Wine Pairing Price"
+          },
+          "courses": {
+            "type": "array",
+            "title": "Courses",
+            "items": {
+              "type": "object",
+              "properties": {
+                "chapter": {
+                  "type": "string",
+                  "title": "Course Number"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Dish Name"
+                },
+                "origin": {
+                  "type": "string",
+                  "title": "Ingredient Origin / Notes"
+                },
+                "pairing": {
+                  "type": "string",
+                  "title": "Sommelier Pairing"
+                },
+                "dietary": {
+                  "type": "string",
+                  "title": "Dietary Tag (e.g. GF, Signature)"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Seasonal Chapters",
+        "heading": "The Autumn Tasting Experience",
+        "basePrice": "₹3,800 per guest",
+        "pairingPrice": "₹6,200 with Sommelier Pairing",
+        "courses": [
+          {
+            "chapter": "01",
+            "title": "Charred Coastal Scallop & Coconut Dashi",
+            "origin": "Line-caught East Coast scallop, smoked curry leaf oil, pickled green mango",
+            "pairing": "Chablis Premier Cru, 2021",
+            "dietary": "GF · Signature"
+          },
+          {
+            "chapter": "02",
+            "title": "Smoked Bamboo Spiced Quail",
+            "origin": "Slow-roasted over tamarind wood embers with black garlic glaze",
+            "pairing": "Pinot Noir, Willamette Valley",
+            "dietary": "Chef's Table"
+          },
+          {
+            "chapter": "03",
+            "title": "Heirloom Millet & Wild Mushroom",
+            "origin": "Foraged shiitake, aged ghee emulsion, crispy shallots",
+            "pairing": "Reserve Chardonnay, Sonoma",
+            "dietary": "V · GF"
           }
         ]
       }

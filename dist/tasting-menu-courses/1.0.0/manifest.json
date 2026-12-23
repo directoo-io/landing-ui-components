@@ -1,0 +1,90 @@
+{
+  "id": "tasting-menu-courses",
+  "name": "Interactive Tasting Menu",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "tasting-menu-courses/1.0.0/index.js",
+  "description": "Fine-dining course chapter cards with live Wine Pairing toggle and sommelier notes.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Section Title"
+      },
+      "basePrice": {
+        "type": "string",
+        "title": "Tasting Price"
+      },
+      "pairingPrice": {
+        "type": "string",
+        "title": "With Wine Pairing Price"
+      },
+      "courses": {
+        "type": "array",
+        "title": "Courses",
+        "items": {
+          "type": "object",
+          "properties": {
+            "chapter": {
+              "type": "string",
+              "title": "Course Number"
+            },
+            "title": {
+              "type": "string",
+              "title": "Dish Name"
+            },
+            "origin": {
+              "type": "string",
+              "title": "Ingredient Origin / Notes"
+            },
+            "pairing": {
+              "type": "string",
+              "title": "Sommelier Pairing"
+            },
+            "dietary": {
+              "type": "string",
+              "title": "Dietary Tag (e.g. GF, Signature)"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Seasonal Chapters",
+    "heading": "The Autumn Tasting Experience",
+    "basePrice": "₹3,800 per guest",
+    "pairingPrice": "₹6,200 with Sommelier Pairing",
+    "courses": [
+      {
+        "chapter": "01",
+        "title": "Charred Coastal Scallop & Coconut Dashi",
+        "origin": "Line-caught East Coast scallop, smoked curry leaf oil, pickled green mango",
+        "pairing": "Chablis Premier Cru, 2021",
+        "dietary": "GF · Signature"
+      },
+      {
+        "chapter": "02",
+        "title": "Smoked Bamboo Spiced Quail",
+        "origin": "Slow-roasted over tamarind wood embers with black garlic glaze",
+        "pairing": "Pinot Noir, Willamette Valley",
+        "dietary": "Chef's Table"
+      },
+      {
+        "chapter": "03",
+        "title": "Heirloom Millet & Wild Mushroom",
+        "origin": "Foraged shiitake, aged ghee emulsion, crispy shallots",
+        "pairing": "Reserve Chardonnay, Sonoma",
+        "dietary": "V · GF"
+      }
+    ]
+  }
+}
