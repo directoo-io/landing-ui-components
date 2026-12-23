@@ -1,0 +1,67 @@
+{
+  "id": "menu-showcase",
+  "name": "Menu & Offerings Grid",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "menu-showcase/1.0.0/index.js",
+  "description": "Responsive grid/flex showcase consuming theme-engine CSS grid variables (--grid-cols-lg/md/sm).",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "heading": {
+        "type": "string",
+        "title": "Section Heading"
+      },
+      "subtitle": {
+        "type": "string",
+        "title": "Subtitle"
+      },
+      "items": {
+        "type": "array",
+        "title": "Menu / Feature Items",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "title": "Title"
+            },
+            "description": {
+              "type": "string",
+              "format": "textarea",
+              "title": "Description"
+            },
+            "price": {
+              "type": "string",
+              "title": "Price / Tag"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "heading": "Signature Offerings",
+    "subtitle": "Prepared fresh with heritage coastal spices.",
+    "items": [
+      {
+        "title": "Coastal Prawn Roast",
+        "description": "Slow-roasted with crushed pepper and curry leaves.",
+        "price": "₹420"
+      },
+      {
+        "title": "Bamboo Chicken",
+        "description": "Wood-fired inside seasoned green bamboo.",
+        "price": "₹380"
+      },
+      {
+        "title": "Ragi Sangati & Natukodi",
+        "description": "Traditional wholesome pairing.",
+        "price": "₹340"
+      }
+    ]
+  }
+}

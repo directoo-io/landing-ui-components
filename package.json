@@ -1,0 +1,19 @@
+{
+  "name": "landing-ui-component-library",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone GitHub-hosted ESM UI Component Library for the Multi-Tenant No-Code Landing Page Platform.",
+  "scripts": {
+    "build": "node scripts/build-library.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  }
+}

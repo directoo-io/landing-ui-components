@@ -1,0 +1,24 @@
+{
+  "id": "cta-banner",
+  "name": "Reservation CTA Banner",
+  "version": "1.0.0",
+  "category": "widget",
+  "entry": "index.tsx",
+  "description": "High-contrast call-to-action banner adapting to --brand-primary.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["title", "buttonLabel"],
+    "properties": {
+      "title": { "type": "string", "title": "Banner Title" },
+      "subtitle": { "type": "string", "title": "Subtitle" },
+      "buttonLabel": { "type": "string", "title": "Button Label" },
+      "buttonUrl": { "type": "string", "format": "uri", "title": "Button URL" }
+    }
+  },
+  "defaultProps": {
+    "title": "Reserve Your Table Tonight",
+    "subtitle": "Family dining, private celebrations, and coastal catering.",
+    "buttonLabel": "Book Now",
+    "buttonUrl": "/book-table"
+  }
+}

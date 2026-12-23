@@ -1,0 +1,51 @@
+{
+  "id": "hero-coastal",
+  "name": "Coastal Heritage Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "hero-coastal/1.0.0/index.js",
+  "description": "Responsive editorial hero with eyebrow badge, headline, CTA, and optional featured image.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "headline"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow Badge"
+      },
+      "headline": {
+        "type": "string",
+        "title": "Headline"
+      },
+      "subheadline": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Subheadline"
+      },
+      "ctaLabel": {
+        "type": "string",
+        "title": "Primary CTA Label"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "Primary CTA URL"
+      },
+      "imageUrl": {
+        "type": "string",
+        "format": "image",
+        "title": "Hero Image URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Coastal Heritage Since 1968",
+    "headline": "Authentic Coastal Flavors, Crafted Daily",
+    "subheadline": "Slow-simmered curries, wood-fired specialties, and warm hospitality.",
+    "ctaLabel": "Explore Menu",
+    "ctaUrl": "#menu",
+    "imageUrl": ""
+  }
+}

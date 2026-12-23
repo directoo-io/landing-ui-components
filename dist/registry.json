@@ -1,0 +1,220 @@
+{
+  "generatedAt": "2026-12-23T07:43:06.604Z",
+  "components": [
+    {
+      "id": "cta-banner",
+      "name": "Reservation CTA Banner",
+      "version": "1.0.0",
+      "category": "widget",
+      "entry": "cta-banner/1.0.0/index.js",
+      "description": "High-contrast call-to-action banner adapting to --brand-primary.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title",
+          "buttonLabel"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Banner Title"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "buttonLabel": {
+            "type": "string",
+            "title": "Button Label"
+          },
+          "buttonUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Button URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "title": "Reserve Your Table Tonight",
+        "subtitle": "Family dining, private celebrations, and coastal catering.",
+        "buttonLabel": "Book Now",
+        "buttonUrl": "/book-table"
+      }
+    },
+    {
+      "id": "hero-coastal",
+      "name": "Coastal Heritage Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "hero-coastal/1.0.0/index.js",
+      "description": "Responsive editorial hero with eyebrow badge, headline, CTA, and optional featured image.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow Badge"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subheadline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subheadline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "Primary CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Primary CTA URL"
+          },
+          "imageUrl": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Coastal Heritage Since 1968",
+        "headline": "Authentic Coastal Flavors, Crafted Daily",
+        "subheadline": "Slow-simmered curries, wood-fired specialties, and warm hospitality.",
+        "ctaLabel": "Explore Menu",
+        "ctaUrl": "#menu",
+        "imageUrl": ""
+      }
+    },
+    {
+      "id": "menu-showcase",
+      "name": "Menu & Offerings Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "menu-showcase/1.0.0/index.js",
+      "description": "Responsive grid/flex showcase consuming theme-engine CSS grid variables (--grid-cols-lg/md/sm).",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Section Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu / Feature Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price / Tag"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Offerings",
+        "subtitle": "Prepared fresh with heritage coastal spices.",
+        "items": [
+          {
+            "title": "Coastal Prawn Roast",
+            "description": "Slow-roasted with crushed pepper and curry leaves.",
+            "price": "₹420"
+          },
+          {
+            "title": "Bamboo Chicken",
+            "description": "Wood-fired inside seasoned green bamboo.",
+            "price": "₹380"
+          },
+          {
+            "title": "Ragi Sangati & Natukodi",
+            "description": "Traditional wholesome pairing.",
+            "price": "₹340"
+          }
+        ]
+      }
+    },
+    {
+      "id": "testimonial-strip",
+      "name": "Guest Testimonials Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "testimonial-strip/1.0.0/index.js",
+      "description": "Multi-column customer review cards styled with tenant CSS tokens.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Section Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role / City"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Loved by Guests",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Best coastal prawn roast in the city.",
+            "role": "Visakhapatnam"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Warm service and authentic heritage flavors.",
+            "role": "Hyderabad"
+          }
+        ]
+      }
+    }
+  ]
+}
