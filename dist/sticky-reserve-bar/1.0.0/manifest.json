@@ -1,0 +1,41 @@
+{
+  "id": "sticky-reserve-bar",
+  "name": "Floating Sticky Reserve Bar",
+  "version": "1.0.0",
+  "category": "widget",
+  "entry": "sticky-reserve-bar/1.0.0/index.js",
+  "description": "Glassmorphic floating bottom reservation and call bar that appears on scroll.",
+  "propsSchema": {
+    "type": "object",
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "statusText": {
+        "type": "string",
+        "title": "Status / Hours"
+      },
+      "ctaLabel": {
+        "type": "string",
+        "title": "CTA Label"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      },
+      "phone": {
+        "type": "string",
+        "title": "Phone"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "Saffron & Coast",
+    "statusText": "Open Tonight · 18:30 – 23:00",
+    "ctaLabel": "Reserve a Table",
+    "ctaUrl": "/book-table",
+    "phone": "+91 891 275 4400"
+  }
+}

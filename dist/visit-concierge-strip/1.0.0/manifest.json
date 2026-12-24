@@ -1,0 +1,62 @@
+{
+  "id": "visit-concierge-strip",
+  "name": "Visit & Concierge Strip",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "visit-concierge-strip/1.0.0/index.js",
+  "description": "Split editorial location, hours, concierge phone, and directions card.",
+  "propsSchema": {
+    "type": "object",
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      },
+      "hours": {
+        "type": "string",
+        "title": "Hours"
+      },
+      "phone": {
+        "type": "string",
+        "title": "Phone"
+      },
+      "email": {
+        "type": "string",
+        "title": "Email"
+      },
+      "notes": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Guest Notes"
+      },
+      "directionsUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "Directions URL"
+      },
+      "reserveUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "Reserve URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Visit & Concierge",
+    "heading": "Plan Your Evening",
+    "address": "Beach Road, Visakhapatnam",
+    "hours": "Tue – Sun · 18:30 – 23:00",
+    "phone": "+91 891 275 4400",
+    "notes": "Valet parking available · Smart casual dining attire",
+    "directionsUrl": "https://maps.google.com",
+    "reserveUrl": "/book-table"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "editorial-bento-gallery",
+  "name": "Editorial Bento Gallery",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "editorial-bento-gallery/1.0.0/index.js",
+  "description": "Responsive editorial photo gallery with captions and click-to-open lightbox preview.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "subtitle": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Subtitle"
+      },
+      "photos": {
+        "type": "array",
+        "title": "Gallery Photos",
+        "items": {
+          "type": "object",
+          "properties": {
+            "url": {
+              "type": "string",
+              "format": "image",
+              "title": "Image URL"
+            },
+            "caption": {
+              "type": "string",
+              "title": "Caption"
+            },
+            "tag": {
+              "type": "string",
+              "title": "Tag"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Atmosphere & Craft",
+    "heading": "Inside the Kitchen & Dining Room",
+    "subtitle": "From open-hearth embers to plated coastal courses.",
+    "photos": []
+  }
+}

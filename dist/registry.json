@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:51:55.804Z",
+  "generatedAt": "2026-12-24T10:58:16.703Z",
   "components": [
     {
       "id": "acet-3d-gallery",
@@ -821,6 +821,63 @@
         "subtitle": "Family dining, private celebrations, and coastal catering.",
         "buttonLabel": "Book Now",
         "buttonUrl": "/book-table"
+      }
+    },
+    {
+      "id": "editorial-bento-gallery",
+      "name": "Editorial Bento Gallery",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "editorial-bento-gallery/1.0.0/index.js",
+      "description": "Responsive editorial photo gallery with captions and click-to-open lightbox preview.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subtitle"
+          },
+          "photos": {
+            "type": "array",
+            "title": "Gallery Photos",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "image",
+                  "title": "Image URL"
+                },
+                "caption": {
+                  "type": "string",
+                  "title": "Caption"
+                },
+                "tag": {
+                  "type": "string",
+                  "title": "Tag"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Atmosphere & Craft",
+        "heading": "Inside the Kitchen & Dining Room",
+        "subtitle": "From open-hearth embers to plated coastal courses.",
+        "photos": []
       }
     },
     {
@@ -3033,6 +3090,47 @@
       }
     },
     {
+      "id": "sticky-reserve-bar",
+      "name": "Floating Sticky Reserve Bar",
+      "version": "1.0.0",
+      "category": "widget",
+      "entry": "sticky-reserve-bar/1.0.0/index.js",
+      "description": "Glassmorphic floating bottom reservation and call bar that appears on scroll.",
+      "propsSchema": {
+        "type": "object",
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "statusText": {
+            "type": "string",
+            "title": "Status / Hours"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "phone": {
+            "type": "string",
+            "title": "Phone"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Saffron & Coast",
+        "statusText": "Open Tonight · 18:30 – 23:00",
+        "ctaLabel": "Reserve a Table",
+        "ctaUrl": "/book-table",
+        "phone": "+91 891 275 4400"
+      }
+    },
+    {
       "id": "tasting-menu-courses",
       "name": "Interactive Tasting Menu",
       "version": "1.0.0",
@@ -3177,6 +3275,68 @@
             "role": "Hyderabad"
           }
         ]
+      }
+    },
+    {
+      "id": "visit-concierge-strip",
+      "name": "Visit & Concierge Strip",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "visit-concierge-strip/1.0.0/index.js",
+      "description": "Split editorial location, hours, concierge phone, and directions card.",
+      "propsSchema": {
+        "type": "object",
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          },
+          "hours": {
+            "type": "string",
+            "title": "Hours"
+          },
+          "phone": {
+            "type": "string",
+            "title": "Phone"
+          },
+          "email": {
+            "type": "string",
+            "title": "Email"
+          },
+          "notes": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Guest Notes"
+          },
+          "directionsUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Directions URL"
+          },
+          "reserveUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "Reserve URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Visit & Concierge",
+        "heading": "Plan Your Evening",
+        "address": "Beach Road, Visakhapatnam",
+        "hours": "Tue – Sun · 18:30 – 23:00",
+        "phone": "+91 891 275 4400",
+        "notes": "Valet parking available · Smart casual dining attire",
+        "directionsUrl": "https://maps.google.com",
+        "reserveUrl": "/book-table"
       }
     }
   ]

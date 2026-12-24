@@ -6,6 +6,7 @@ export interface ChefsTableStoryProps {
   quote: string;
   chefName?: string;
   story?: string;
+  imageUrl?: string;
   ctaLabel?: string;
   ctaUrl?: string;
 }
@@ -16,6 +17,7 @@ export default function ChefsTableStory({
   quote,
   chefName,
   story,
+  imageUrl,
   ctaLabel = 'Inquire for Private Dining',
   ctaUrl = '/book-table',
 }: ChefsTableStoryProps) {
@@ -77,15 +79,37 @@ export default function ChefsTableStory({
         )}
       </div>
 
-      <blockquote
-        style={{
-          margin: 0,
-          backgroundColor: 'var(--brand-surface, #ffffff)',
-          borderRadius: 'var(--radius-card, 1rem)',
-          padding: '2.25rem',
-          border: '1px solid var(--card-border, rgba(0,0,0,0.1))',
-        }}
-      >
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+        {imageUrl && (
+          <div
+            style={{
+              borderRadius: 'var(--radius-card, 1rem)',
+              overflow: 'hidden',
+              border: '1px solid var(--card-border, rgba(0,0,0,0.1))',
+            }}
+          >
+            <img
+              src={imageUrl}
+              alt={chefName || heading}
+              loading="lazy"
+              style={{
+                width: '100%',
+                aspectRatio: '16 / 10',
+                objectFit: 'cover',
+                display: 'block',
+              }}
+            />
+          </div>
+        )}
+        <blockquote
+          style={{
+            margin: 0,
+            backgroundColor: 'var(--brand-surface, #ffffff)',
+            borderRadius: 'var(--radius-card, 1rem)',
+            padding: '2.25rem',
+            border: '1px solid var(--card-border, rgba(0,0,0,0.1))',
+          }}
+        >
         <p
           style={{
             fontFamily: "var(--section-font-family, var(--font-heading, Georgia, serif))",
@@ -103,7 +127,8 @@ export default function ChefsTableStory({
             {chefName}
           </footer>
         )}
-      </blockquote>
+        </blockquote>
+      </div>
     </div>
   );
 }

@@ -6,6 +6,7 @@ export interface MichelinEditorialHeroProps {
   eyebrow?: string;
   headline: string;
   subline?: string;
+  heroImage?: string;
   primaryCta?: string;
   primaryUrl?: string;
   secondaryCta?: string;
@@ -18,6 +19,7 @@ export default function MichelinEditorialHero({
   eyebrow = '2026 CULINARY SELECTION',
   headline,
   subline,
+  heroImage,
   primaryCta = 'Reserve a Table',
   primaryUrl = '/book-table',
   secondaryCta = 'Explore Tasting Menu',
@@ -26,15 +28,44 @@ export default function MichelinEditorialHero({
   return (
     <section
       style={{
-        background: 'var(--section-bg, linear-gradient(160deg, #0d0c0b 0%, #1c1714 55%, #120f0d 100%))',
+        background: 'var(--section-bg, linear-gradient(160deg, #0b0a09 0%, #1c1714 55%, #0f0d0b 100%))',
         color: '#f5efe6',
-        padding: '2.5rem 1.5rem 5rem',
+        padding: '3rem 1.5rem 5.5rem',
         position: 'relative',
         overflow: 'hidden',
       }}
     >
+      {heroImage && (
+        <>
+          <img
+            src={heroImage}
+            alt=""
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              inset: 0,
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              opacity: 0.32,
+              pointerEvents: 'none',
+            }}
+          />
+          <div
+            aria-hidden="true"
+            style={{
+              position: 'absolute',
+              inset: 0,
+              background: 'linear-gradient(180deg, rgba(11,10,9,0.78) 0%, rgba(11,10,9,0.62) 50%, rgba(11,10,9,0.92) 100%)',
+              pointerEvents: 'none',
+            }}
+          />
+        </>
+      )}
       <div
         style={{
+          position: 'relative',
+          zIndex: 2,
           maxWidth: 'var(--section-container-max-width, 1200px)',
           margin: '0 auto',
           display: 'flex',
