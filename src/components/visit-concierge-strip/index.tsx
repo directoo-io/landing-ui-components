@@ -26,6 +26,7 @@ export default function VisitConciergeStrip({
   return (
     <div
       id="visit"
+      className="vcs-root"
       style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
@@ -36,6 +37,23 @@ export default function VisitConciergeStrip({
         padding: '2.25rem',
       }}
     >
+      <style>{`
+        .vcs-details {
+          display: grid;
+          gap: 1rem;
+          align-content: center;
+          border-left: 1px solid var(--card-border, rgba(128,128,128,0.16));
+          padding-left: 1.5rem;
+        }
+        @media (max-width: 680px) {
+          .vcs-details {
+            border-left: none;
+            padding-left: 0;
+            border-top: 1px solid var(--card-border, rgba(128,128,128,0.16));
+            padding-top: 1.5rem;
+          }
+        }
+      `}</style>
       <div>
         {eyebrow && (
           <div
@@ -102,15 +120,7 @@ export default function VisitConciergeStrip({
         </div>
       </div>
 
-      <div
-        style={{
-          display: 'grid',
-          gap: '1rem',
-          alignContent: 'center',
-          borderLeft: '1px solid var(--card-border, rgba(128,128,128,0.16))',
-          paddingLeft: '1.5rem',
-        }}
-      >
+      <div className="vcs-details">
         <div>
           <div style={{ fontSize: '0.7rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--brand-muted, #78716c)', marginBottom: '0.2rem' }}>
             Location

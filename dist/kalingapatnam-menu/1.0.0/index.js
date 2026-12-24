@@ -87,6 +87,39 @@ import{useState as d}from"react";import{Fragment as b,jsx as e,jsxs as t}from"re
 .kp-hd-nav a:hover {
   color: var(--kp-maroon);
 }
+.kp-hd-burger {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(74, 14, 20, 0.25);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--heading-color, var(--kp-maroon));
+  cursor: pointer;
+}
+.kp-hd-mobile-drawer {
+  display: none;
+  padding: 12px 24px 16px;
+  border-top: 1px solid rgba(74, 14, 20, 0.08);
+  flex-direction: column;
+  gap: 10px;
+}
+.kp-hd-mobile-drawer a {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--body-color, var(--kp-ink));
+  font-weight: 600;
+  padding: 6px 0;
+}
+@media (max-width: 720px) {
+  .kp-hd-nav { display: none; }
+  .kp-hd-since { display: none; }
+  .kp-hd-burger { display: inline-flex; align-items: center; justify-content: center; }
+  .kp-hd-mobile-drawer.is-open { display: flex; }
+}
 .kp-btn-gold {
   display: inline-flex;
   align-items: center;
@@ -346,5 +379,5 @@ import{useState as d}from"react";import{Fragment as b,jsx as e,jsxs as t}from"re
   text-decoration: none;
 }
 .kp-ftr a:hover { color: var(--kp-gold); }
-`;function m(){return e("style",{children:c})}function s(r){let n=Array.isArray(r.items)?r.items:[{name:"Kalingapatnam Dum Biryani",badge:"House Signature",price:"\u20B9360",veg:!1,description:"Aged basmati layered over slow-braised spiced meat and saffron."},{name:"Guntur Mirchi Kodi",badge:"Chef Special",price:"\u20B9310",veg:!1,description:"Crisp-seared chicken tossed with roasted Guntur chilies and curry leaf."},{name:"Paneer Vepudu",badge:"Vegetarian",price:"\u20B9280",veg:!0,description:"Golden cottage cheese cubes wok-tossed with crushed black pepper."},{name:"Royyala Iguru",badge:"Coastal Classic",price:"\u20B9420",veg:!1,description:"Coastal prawns simmered in caramelized onion and ginger masala."}],[i,o]=d("all"),p=i==="veg"?n.filter(a=>a.veg===!0):n;return t("section",{className:"kp-scope kp-sec",id:"menu",children:[e(m,{}),t("div",{className:"kp-wrap",children:[t("div",{className:"kp-sec-head",style:{display:"flex",justifyContent:"space-between",alignItems:"flex-end",flexWrap:"wrap",gap:"16px"},children:[t("div",{children:[e("p",{className:"kp-eyebrow",children:r.label||"Signatures \xB7 \u0C2E\u0C3E \u0C2A\u0C4D\u0C30\u0C24\u0C4D\u0C2F\u0C47\u0C15\u0C24\u0C32\u0C41"}),e("h2",{className:"kp-sec-title",children:r.title||"Plates to begin with."})]}),t("div",{style:{display:"flex",gap:"8px"},children:[e("button",{type:"button",onClick:()=>o("all"),style:{padding:"7px 14px",borderRadius:"999px",fontSize:"12px",fontWeight:600,cursor:"pointer",border:"1px solid #4a0e14",background:i==="all"?"#4a0e14":"transparent",color:i==="all"?"#fbf7ee":"#4a0e14"},children:"All Plates"}),e("button",{type:"button",onClick:()=>o("veg"),style:{padding:"7px 14px",borderRadius:"999px",fontSize:"12px",fontWeight:600,cursor:"pointer",border:"1px solid #4a0e14",background:i==="veg"?"#4a0e14":"transparent",color:i==="veg"?"#fbf7ee":"#4a0e14"},children:"Veg Only"})]})]}),e("div",{className:"kp-grid-4",children:p.map((a,l)=>t("article",{className:"kp-card",children:[a.image&&e("img",{src:a.image,alt:a.name,className:"kp-dish-img",loading:"lazy"}),e("h3",{className:"kp-dish-title",children:a.name}),e("p",{className:"kp-dish-desc",children:a.description}),t("div",{className:"kp-dish-meta",children:[t("span",{children:[e("i",{className:`kp-dot ${a.veg?"":"nv"}`}),a.badge||(a.veg?"Veg":"Signature")]}),a.price&&e("span",{children:a.price})]})]},l))}),r.ctaText&&e("div",{style:{marginTop:"36px",textAlign:"center"},children:t("a",{href:r.ctaUrl||"#menu",className:"kp-btn-wine",children:[r.ctaText," \u2192"]})})]})]})}import{jsx as f}from"react/jsx-runtime";function g(r){return f(s,{...r})}export{g as default};
+`;function g(){return e("style",{children:c})}function s(r){let n=Array.isArray(r.items)?r.items:[{name:"Kalingapatnam Dum Biryani",badge:"House Signature",price:"\u20B9360",veg:!1,description:"Aged basmati layered over slow-braised spiced meat and saffron."},{name:"Guntur Mirchi Kodi",badge:"Chef Special",price:"\u20B9310",veg:!1,description:"Crisp-seared chicken tossed with roasted Guntur chilies and curry leaf."},{name:"Paneer Vepudu",badge:"Vegetarian",price:"\u20B9280",veg:!0,description:"Golden cottage cheese cubes wok-tossed with crushed black pepper."},{name:"Royyala Iguru",badge:"Coastal Classic",price:"\u20B9420",veg:!1,description:"Coastal prawns simmered in caramelized onion and ginger masala."}],[i,o]=d("all"),p=i==="veg"?n.filter(a=>a.veg===!0):n;return t("section",{className:"kp-scope kp-sec",id:"menu",children:[e(g,{}),t("div",{className:"kp-wrap",children:[t("div",{className:"kp-sec-head",style:{display:"flex",justifyContent:"space-between",alignItems:"flex-end",flexWrap:"wrap",gap:"16px"},children:[t("div",{children:[e("p",{className:"kp-eyebrow",children:r.label||"Signatures \xB7 \u0C2E\u0C3E \u0C2A\u0C4D\u0C30\u0C24\u0C4D\u0C2F\u0C47\u0C15\u0C24\u0C32\u0C41"}),e("h2",{className:"kp-sec-title",children:r.title||"Plates to begin with."})]}),t("div",{style:{display:"flex",gap:"8px"},children:[e("button",{type:"button",onClick:()=>o("all"),style:{padding:"7px 14px",borderRadius:"999px",fontSize:"12px",fontWeight:600,cursor:"pointer",border:"1px solid #4a0e14",background:i==="all"?"#4a0e14":"transparent",color:i==="all"?"#fbf7ee":"#4a0e14"},children:"All Plates"}),e("button",{type:"button",onClick:()=>o("veg"),style:{padding:"7px 14px",borderRadius:"999px",fontSize:"12px",fontWeight:600,cursor:"pointer",border:"1px solid #4a0e14",background:i==="veg"?"#4a0e14":"transparent",color:i==="veg"?"#fbf7ee":"#4a0e14"},children:"Veg Only"})]})]}),e("div",{className:"kp-grid-4",children:p.map((a,l)=>t("article",{className:"kp-card",children:[a.image&&e("img",{src:a.image,alt:a.name,className:"kp-dish-img",loading:"lazy"}),e("h3",{className:"kp-dish-title",children:a.name}),e("p",{className:"kp-dish-desc",children:a.description}),t("div",{className:"kp-dish-meta",children:[t("span",{children:[e("i",{className:`kp-dot ${a.veg?"":"nv"}`}),a.badge||(a.veg?"Veg":"Signature")]}),a.price&&e("span",{children:a.price})]})]},l))}),r.ctaText&&e("div",{style:{marginTop:"36px",textAlign:"center"},children:t("a",{href:r.ctaUrl||"#menu",className:"kp-btn-wine",children:[r.ctaText," \u2192"]})})]})]})}import{jsx as f}from"react/jsx-runtime";function m(r){return f(s,{...r})}export{m as default};
 //# sourceMappingURL=index.js.map

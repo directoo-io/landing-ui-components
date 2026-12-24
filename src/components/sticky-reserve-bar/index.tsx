@@ -18,12 +18,34 @@ export default function StickyReserveBar({
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => {
-      setVisible(window.scrollY > 260);
+    let footerInView = false;
+    const footerEl = document.querySelector('footer');
+
+    const updateVisibility = () => {
+      setVisible(window.scrollY > 260 && !footerInView);
     };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+
+    const observer =
+      footerEl && typeof IntersectionObserver !== 'undefined'
+        ? new IntersectionObserver(
+            (entries) => {
+              footerInView = entries.some((entry) => entry.isIntersecting);
+              updateVisibility();
+            },
+            { threshold: 0.05 },
+          )
+        : null;
+
+    if (observer && footerEl) {
+      observer.observe(footerEl);
+    }
+
+    updateVisibility();
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', updateVisibility);
+      observer?.disconnect();
+    };
   }, []);
 
   if (!visible) return null;

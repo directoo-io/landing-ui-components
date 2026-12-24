@@ -87,6 +87,39 @@ import{useState as f}from"react";import{Fragment as k,jsx as a,jsxs as r}from"re
 .kp-hd-nav a:hover {
   color: var(--kp-maroon);
 }
+.kp-hd-burger {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(74, 14, 20, 0.25);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--heading-color, var(--kp-maroon));
+  cursor: pointer;
+}
+.kp-hd-mobile-drawer {
+  display: none;
+  padding: 12px 24px 16px;
+  border-top: 1px solid rgba(74, 14, 20, 0.08);
+  flex-direction: column;
+  gap: 10px;
+}
+.kp-hd-mobile-drawer a {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--body-color, var(--kp-ink));
+  font-weight: 600;
+  padding: 6px 0;
+}
+@media (max-width: 720px) {
+  .kp-hd-nav { display: none; }
+  .kp-hd-since { display: none; }
+  .kp-hd-burger { display: inline-flex; align-items: center; justify-content: center; }
+  .kp-hd-mobile-drawer.is-open { display: flex; }
+}
 .kp-btn-gold {
   display: inline-flex;
   align-items: center;
