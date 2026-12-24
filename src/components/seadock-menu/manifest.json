@@ -1,0 +1,67 @@
+{
+  "id": "seadock-menu",
+  "name": "Seadock Menu Grid",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Seadock themed Menu Grid section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "subtitle": {
+        "type": "string",
+        "title": "Subtitle"
+      },
+      "items": {
+        "type": "array",
+        "title": "Menu Items",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "title": "Dish"
+            },
+            "description": {
+              "type": "string",
+              "format": "textarea",
+              "title": "Description"
+            },
+            "price": {
+              "type": "string",
+              "title": "Price"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "heading": "Signature Specials",
+    "subtitle": "Crafted fresh to order.",
+    "items": [
+      {
+        "title": "Chef Special Platter",
+        "description": "Signature starters & mains.",
+        "price": "₹420"
+      },
+      {
+        "title": "Heritage Biryani",
+        "description": "Slow-cooked aromatic rice.",
+        "price": "₹360"
+      },
+      {
+        "title": "Artisan Dessert",
+        "description": "House-made sweet finish.",
+        "price": "₹220"
+      }
+    ]
+  }
+}

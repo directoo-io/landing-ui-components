@@ -1,0 +1,33 @@
+{
+  "id": "le-tosoro-footer",
+  "name": "Le Tosoro Footer",
+  "version": "1.0.0",
+  "category": "footer",
+  "entry": "index.tsx",
+  "description": "Le Tosoro themed Footer section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "copyright": {
+        "type": "string",
+        "title": "Copyright"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "Le Tosoro Artisanal",
+    "copyright": "© 2026 All rights reserved.",
+    "address": "Hyderabad, India"
+  }
+}

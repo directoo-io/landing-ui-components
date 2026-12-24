@@ -1,0 +1,33 @@
+{
+  "id": "saffron-ember-footer",
+  "name": "Saffron & Ember Footer",
+  "version": "1.0.0",
+  "category": "footer",
+  "entry": "saffron-ember-footer/1.0.0/index.js",
+  "description": "Saffron & Ember themed Footer section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "copyright": {
+        "type": "string",
+        "title": "Copyright"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "Saffron & Ember",
+    "copyright": "© 2026 All rights reserved.",
+    "address": "Hyderabad, India"
+  }
+}

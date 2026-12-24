@@ -1,0 +1,33 @@
+{
+  "id": "kalingapatnam-footer",
+  "name": "New Kalingapatnam Footer",
+  "version": "1.0.0",
+  "category": "footer",
+  "entry": "index.tsx",
+  "description": "New Kalingapatnam themed Footer section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "copyright": {
+        "type": "string",
+        "title": "Copyright"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "New Kalingapatnam",
+    "copyright": "© 2026 All rights reserved.",
+    "address": "Hyderabad, India"
+  }
+}

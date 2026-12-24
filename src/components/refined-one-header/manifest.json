@@ -1,0 +1,39 @@
+{
+  "id": "refined-one-header",
+  "name": "4M Biryani Header",
+  "version": "1.0.0",
+  "category": "header",
+  "entry": "index.tsx",
+  "description": "4M Biryani themed Header section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "tagline": {
+        "type": "string",
+        "title": "Tagline"
+      },
+      "ctaLabel": {
+        "type": "string",
+        "title": "CTA Label"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "4M Biryani House",
+    "tagline": "Crafted Fresh Daily",
+    "ctaLabel": "Order Now",
+    "ctaUrl": "#menu"
+  }
+}

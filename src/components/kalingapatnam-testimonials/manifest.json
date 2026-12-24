@@ -1,0 +1,57 @@
+{
+  "id": "kalingapatnam-testimonials",
+  "name": "New Kalingapatnam Testimonials",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "New Kalingapatnam themed Testimonials section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "reviews": {
+        "type": "array",
+        "title": "Reviews",
+        "items": {
+          "type": "object",
+          "properties": {
+            "author": {
+              "type": "string",
+              "title": "Author"
+            },
+            "quote": {
+              "type": "string",
+              "format": "textarea",
+              "title": "Quote"
+            },
+            "role": {
+              "type": "string",
+              "title": "Role"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "heading": "Guest Voices",
+    "reviews": [
+      {
+        "author": "Ananya R.",
+        "quote": "Unforgettable flavours and warm hospitality.",
+        "role": "Google Review"
+      },
+      {
+        "author": "Karthik M.",
+        "quote": "Fast direct delivery every time.",
+        "role": "Regular Guest"
+      }
+    ]
+  }
+}

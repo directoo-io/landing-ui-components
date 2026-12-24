@@ -1,0 +1,51 @@
+{
+  "id": "maryadaramanna-hero",
+  "name": "Maryadaramanna Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "index.tsx",
+  "description": "Maryadaramanna themed Hero section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "headline"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "headline": {
+        "type": "string",
+        "title": "Headline"
+      },
+      "subline": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Subline"
+      },
+      "ctaText": {
+        "type": "string",
+        "title": "CTA Text"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      },
+      "heroImage": {
+        "type": "string",
+        "format": "image",
+        "title": "Hero Image URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Maryadaramanna Royal",
+    "headline": "Honest Food, Crafted with Care.",
+    "subline": "Freshly prepared dishes and warm dining.",
+    "ctaText": "Order Now",
+    "ctaUrl": "#menu",
+    "heroImage": ""
+  }
+}

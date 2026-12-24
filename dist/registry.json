@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:13:51.244Z",
+  "generatedAt": "2026-12-24T07:28:48.989Z",
   "components": [
     {
       "id": "acet-3d-gallery",
@@ -413,6 +413,320 @@
       }
     },
     {
+      "id": "antera-footer",
+      "name": "AnTeRa Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "antera-footer/1.0.0/index.js",
+      "description": "AnTeRa themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "AnTeRa Kitchen & Bar",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "antera-header",
+      "name": "AnTeRa Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "antera-header/1.0.0/index.js",
+      "description": "AnTeRa themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "AnTeRa Kitchen & Bar",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "antera-hero",
+      "name": "AnTeRa Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "antera-hero/1.0.0/index.js",
+      "description": "AnTeRa themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "AnTeRa Kitchen & Bar",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "antera-menu",
+      "name": "AnTeRa Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "antera-menu/1.0.0/index.js",
+      "description": "AnTeRa themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "antera-testimonials",
+      "name": "AnTeRa Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "antera-testimonials/1.0.0/index.js",
+      "description": "AnTeRa themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "antera-why",
+      "name": "AnTeRa Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "antera-why/1.0.0/index.js",
+      "description": "AnTeRa themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
       "id": "chefs-table-story",
       "name": "Chef's Table & Accolades",
       "version": "1.0.0",
@@ -561,6 +875,634 @@
       }
     },
     {
+      "id": "kalingapatnam-footer",
+      "name": "New Kalingapatnam Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "kalingapatnam-footer/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "New Kalingapatnam",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "kalingapatnam-header",
+      "name": "New Kalingapatnam Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "kalingapatnam-header/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "New Kalingapatnam",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "kalingapatnam-hero",
+      "name": "New Kalingapatnam Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "kalingapatnam-hero/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "New Kalingapatnam",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "kalingapatnam-menu",
+      "name": "New Kalingapatnam Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "kalingapatnam-menu/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kalingapatnam-testimonials",
+      "name": "New Kalingapatnam Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "kalingapatnam-testimonials/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kalingapatnam-why",
+      "name": "New Kalingapatnam Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "kalingapatnam-why/1.0.0/index.js",
+      "description": "New Kalingapatnam themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-tosoro-footer",
+      "name": "Le Tosoro Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "le-tosoro-footer/1.0.0/index.js",
+      "description": "Le Tosoro themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Le Tosoro Artisanal",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "le-tosoro-header",
+      "name": "Le Tosoro Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "le-tosoro-header/1.0.0/index.js",
+      "description": "Le Tosoro themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Le Tosoro Artisanal",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "le-tosoro-hero",
+      "name": "Le Tosoro Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "le-tosoro-hero/1.0.0/index.js",
+      "description": "Le Tosoro themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Le Tosoro Artisanal",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "le-tosoro-menu",
+      "name": "Le Tosoro Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "le-tosoro-menu/1.0.0/index.js",
+      "description": "Le Tosoro themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-tosoro-testimonials",
+      "name": "Le Tosoro Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "le-tosoro-testimonials/1.0.0/index.js",
+      "description": "Le Tosoro themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "le-tosoro-why",
+      "name": "Le Tosoro Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "le-tosoro-why/1.0.0/index.js",
+      "description": "Le Tosoro themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
       "id": "magic-border-beam",
       "name": "Border Beam Spotlight",
       "version": "1.0.0",
@@ -702,6 +1644,320 @@
       }
     },
     {
+      "id": "maryadaramanna-footer",
+      "name": "Maryadaramanna Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "maryadaramanna-footer/1.0.0/index.js",
+      "description": "Maryadaramanna themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Maryadaramanna Royal",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "maryadaramanna-header",
+      "name": "Maryadaramanna Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "maryadaramanna-header/1.0.0/index.js",
+      "description": "Maryadaramanna themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Maryadaramanna Royal",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "maryadaramanna-hero",
+      "name": "Maryadaramanna Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "maryadaramanna-hero/1.0.0/index.js",
+      "description": "Maryadaramanna themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Maryadaramanna Royal",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "maryadaramanna-menu",
+      "name": "Maryadaramanna Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "maryadaramanna-menu/1.0.0/index.js",
+      "description": "Maryadaramanna themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maryadaramanna-testimonials",
+      "name": "Maryadaramanna Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "maryadaramanna-testimonials/1.0.0/index.js",
+      "description": "Maryadaramanna themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "maryadaramanna-why",
+      "name": "Maryadaramanna Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "maryadaramanna-why/1.0.0/index.js",
+      "description": "Maryadaramanna themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
       "id": "menu-showcase",
       "name": "Menu & Offerings Grid",
       "version": "1.0.0",
@@ -832,6 +2088,948 @@
         "primaryUrl": "/book-table",
         "secondaryCta": "Explore Tasting Menu",
         "secondaryUrl": "#tasting-menu"
+      }
+    },
+    {
+      "id": "refined-one-footer",
+      "name": "4M Biryani Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "refined-one-footer/1.0.0/index.js",
+      "description": "4M Biryani themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "4M Biryani House",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "refined-one-header",
+      "name": "4M Biryani Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "refined-one-header/1.0.0/index.js",
+      "description": "4M Biryani themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "4M Biryani House",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "refined-one-hero",
+      "name": "4M Biryani Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "refined-one-hero/1.0.0/index.js",
+      "description": "4M Biryani themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "4M Biryani House",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "refined-one-menu",
+      "name": "4M Biryani Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "refined-one-menu/1.0.0/index.js",
+      "description": "4M Biryani themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "refined-one-testimonials",
+      "name": "4M Biryani Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "refined-one-testimonials/1.0.0/index.js",
+      "description": "4M Biryani themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "refined-one-why",
+      "name": "4M Biryani Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "refined-one-why/1.0.0/index.js",
+      "description": "4M Biryani themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
+      "id": "saffron-ember-footer",
+      "name": "Saffron & Ember Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "saffron-ember-footer/1.0.0/index.js",
+      "description": "Saffron & Ember themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Saffron & Ember",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "saffron-ember-header",
+      "name": "Saffron & Ember Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "saffron-ember-header/1.0.0/index.js",
+      "description": "Saffron & Ember themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Saffron & Ember",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "saffron-ember-hero",
+      "name": "Saffron & Ember Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "saffron-ember-hero/1.0.0/index.js",
+      "description": "Saffron & Ember themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Saffron & Ember",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "saffron-ember-menu",
+      "name": "Saffron & Ember Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "saffron-ember-menu/1.0.0/index.js",
+      "description": "Saffron & Ember themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saffron-ember-testimonials",
+      "name": "Saffron & Ember Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "saffron-ember-testimonials/1.0.0/index.js",
+      "description": "Saffron & Ember themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "saffron-ember-why",
+      "name": "Saffron & Ember Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "saffron-ember-why/1.0.0/index.js",
+      "description": "Saffron & Ember themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
+      }
+    },
+    {
+      "id": "seadock-footer",
+      "name": "Seadock Footer",
+      "version": "1.0.0",
+      "category": "footer",
+      "entry": "seadock-footer/1.0.0/index.js",
+      "description": "Seadock themed Footer section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "copyright": {
+            "type": "string",
+            "title": "Copyright"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Seadock Coastal",
+        "copyright": "© 2026 All rights reserved.",
+        "address": "Hyderabad, India"
+      }
+    },
+    {
+      "id": "seadock-header",
+      "name": "Seadock Header",
+      "version": "1.0.0",
+      "category": "header",
+      "entry": "seadock-header/1.0.0/index.js",
+      "description": "Seadock themed Header section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "brandName"
+        ],
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline"
+          },
+          "ctaLabel": {
+            "type": "string",
+            "title": "CTA Label"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "brandName": "Seadock Coastal",
+        "tagline": "Crafted Fresh Daily",
+        "ctaLabel": "Order Now",
+        "ctaUrl": "#menu"
+      }
+    },
+    {
+      "id": "seadock-hero",
+      "name": "Seadock Hero",
+      "version": "1.0.0",
+      "category": "hero",
+      "entry": "seadock-hero/1.0.0/index.js",
+      "description": "Seadock themed Hero section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "headline"
+        ],
+        "properties": {
+          "eyebrow": {
+            "type": "string",
+            "title": "Eyebrow"
+          },
+          "headline": {
+            "type": "string",
+            "title": "Headline"
+          },
+          "subline": {
+            "type": "string",
+            "format": "textarea",
+            "title": "Subline"
+          },
+          "ctaText": {
+            "type": "string",
+            "title": "CTA Text"
+          },
+          "ctaUrl": {
+            "type": "string",
+            "format": "uri",
+            "title": "CTA URL"
+          },
+          "heroImage": {
+            "type": "string",
+            "format": "image",
+            "title": "Hero Image URL"
+          }
+        }
+      },
+      "defaultProps": {
+        "eyebrow": "Seadock Coastal",
+        "headline": "Honest Food, Crafted with Care.",
+        "subline": "Freshly prepared dishes and warm dining.",
+        "ctaText": "Order Now",
+        "ctaUrl": "#menu",
+        "heroImage": ""
+      }
+    },
+    {
+      "id": "seadock-menu",
+      "name": "Seadock Menu Grid",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "seadock-menu/1.0.0/index.js",
+      "description": "Seadock themed Menu Grid section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "subtitle": {
+            "type": "string",
+            "title": "Subtitle"
+          },
+          "items": {
+            "type": "array",
+            "title": "Menu Items",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "title": "Dish"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                },
+                "price": {
+                  "type": "string",
+                  "title": "Price"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Signature Specials",
+        "subtitle": "Crafted fresh to order.",
+        "items": [
+          {
+            "title": "Chef Special Platter",
+            "description": "Signature starters & mains.",
+            "price": "₹420"
+          },
+          {
+            "title": "Heritage Biryani",
+            "description": "Slow-cooked aromatic rice.",
+            "price": "₹360"
+          },
+          {
+            "title": "Artisan Dessert",
+            "description": "House-made sweet finish.",
+            "price": "₹220"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seadock-testimonials",
+      "name": "Seadock Testimonials",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "seadock-testimonials/1.0.0/index.js",
+      "description": "Seadock themed Testimonials section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "heading"
+        ],
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "reviews": {
+            "type": "array",
+            "title": "Reviews",
+            "items": {
+              "type": "object",
+              "properties": {
+                "author": {
+                  "type": "string",
+                  "title": "Author"
+                },
+                "quote": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Quote"
+                },
+                "role": {
+                  "type": "string",
+                  "title": "Role"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "heading": "Guest Voices",
+        "reviews": [
+          {
+            "author": "Ananya R.",
+            "quote": "Unforgettable flavours and warm hospitality.",
+            "role": "Google Review"
+          },
+          {
+            "author": "Karthik M.",
+            "quote": "Fast direct delivery every time.",
+            "role": "Regular Guest"
+          }
+        ]
+      }
+    },
+    {
+      "id": "seadock-why",
+      "name": "Seadock Why Us",
+      "version": "1.0.0",
+      "category": "section",
+      "entry": "seadock-why/1.0.0/index.js",
+      "description": "Seadock themed Why Us section.",
+      "propsSchema": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cards": {
+            "type": "array",
+            "title": "Cards",
+            "items": {
+              "type": "object",
+              "properties": {
+                "icon": {
+                  "type": "string",
+                  "title": "Icon"
+                },
+                "title": {
+                  "type": "string",
+                  "title": "Title"
+                },
+                "description": {
+                  "type": "string",
+                  "format": "textarea",
+                  "title": "Description"
+                }
+              }
+            }
+          }
+        }
+      },
+      "defaultProps": {
+        "label": "Why Choose Us",
+        "title": "Our Culinary Promise",
+        "cards": [
+          {
+            "icon": "🔥",
+            "title": "Zero Commission",
+            "description": "Direct ordering from our kitchen."
+          },
+          {
+            "icon": "🌿",
+            "title": "Fresh Spices",
+            "description": "Ground daily in-house."
+          },
+          {
+            "icon": "⚡",
+            "title": "Fast Delivery",
+            "description": "Hot to your doorstep."
+          }
+        ]
       }
     },
     {

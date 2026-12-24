@@ -1,0 +1,33 @@
+{
+  "id": "seadock-footer",
+  "name": "Seadock Footer",
+  "version": "1.0.0",
+  "category": "footer",
+  "entry": "index.tsx",
+  "description": "Seadock themed Footer section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "copyright": {
+        "type": "string",
+        "title": "Copyright"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "Seadock Coastal",
+    "copyright": "© 2026 All rights reserved.",
+    "address": "Hyderabad, India"
+  }
+}

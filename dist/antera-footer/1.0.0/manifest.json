@@ -1,0 +1,33 @@
+{
+  "id": "antera-footer",
+  "name": "AnTeRa Footer",
+  "version": "1.0.0",
+  "category": "footer",
+  "entry": "antera-footer/1.0.0/index.js",
+  "description": "AnTeRa themed Footer section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "copyright": {
+        "type": "string",
+        "title": "Copyright"
+      },
+      "address": {
+        "type": "string",
+        "title": "Address"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "AnTeRa Kitchen & Bar",
+    "copyright": "© 2026 All rights reserved.",
+    "address": "Hyderabad, India"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "seadock-why",
+  "name": "Seadock Why Us",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "seadock-why/1.0.0/index.js",
+  "description": "Seadock themed Why Us section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "title"
+    ],
+    "properties": {
+      "label": {
+        "type": "string",
+        "title": "Label"
+      },
+      "title": {
+        "type": "string",
+        "title": "Title"
+      },
+      "cards": {
+        "type": "array",
+        "title": "Cards",
+        "items": {
+          "type": "object",
+          "properties": {
+            "icon": {
+              "type": "string",
+              "title": "Icon"
+            },
+            "title": {
+              "type": "string",
+              "title": "Title"
+            },
+            "description": {
+              "type": "string",
+              "format": "textarea",
+              "title": "Description"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "label": "Why Choose Us",
+    "title": "Our Culinary Promise",
+    "cards": [
+      {
+        "icon": "🔥",
+        "title": "Zero Commission",
+        "description": "Direct ordering from our kitchen."
+      },
+      {
+        "icon": "🌿",
+        "title": "Fresh Spices",
+        "description": "Ground daily in-house."
+      },
+      {
+        "icon": "⚡",
+        "title": "Fast Delivery",
+        "description": "Hot to your doorstep."
+      }
+    ]
+  }
+}

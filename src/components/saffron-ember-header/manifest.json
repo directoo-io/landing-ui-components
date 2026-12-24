@@ -1,0 +1,39 @@
+{
+  "id": "saffron-ember-header",
+  "name": "Saffron & Ember Header",
+  "version": "1.0.0",
+  "category": "header",
+  "entry": "index.tsx",
+  "description": "Saffron & Ember themed Header section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "brandName"
+    ],
+    "properties": {
+      "brandName": {
+        "type": "string",
+        "title": "Brand Name"
+      },
+      "tagline": {
+        "type": "string",
+        "title": "Tagline"
+      },
+      "ctaLabel": {
+        "type": "string",
+        "title": "CTA Label"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "brandName": "Saffron & Ember",
+    "tagline": "Crafted Fresh Daily",
+    "ctaLabel": "Order Now",
+    "ctaUrl": "#menu"
+  }
+}

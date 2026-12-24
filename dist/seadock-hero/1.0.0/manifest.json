@@ -1,0 +1,51 @@
+{
+  "id": "seadock-hero",
+  "name": "Seadock Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "seadock-hero/1.0.0/index.js",
+  "description": "Seadock themed Hero section.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "headline"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "headline": {
+        "type": "string",
+        "title": "Headline"
+      },
+      "subline": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Subline"
+      },
+      "ctaText": {
+        "type": "string",
+        "title": "CTA Text"
+      },
+      "ctaUrl": {
+        "type": "string",
+        "format": "uri",
+        "title": "CTA URL"
+      },
+      "heroImage": {
+        "type": "string",
+        "format": "image",
+        "title": "Hero Image URL"
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Seadock Coastal",
+    "headline": "Honest Food, Crafted with Care.",
+    "subline": "Freshly prepared dishes and warm dining.",
+    "ctaText": "Order Now",
+    "ctaUrl": "#menu",
+    "heroImage": ""
+  }
+}
