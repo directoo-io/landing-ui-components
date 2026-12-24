@@ -1,0 +1,34 @@
+{
+  "id": "parallax-story-hero",
+  "name": "Parallax Story Hero",
+  "version": "1.0.0",
+  "category": "hero",
+  "entry": "index.tsx",
+  "description": "Multi-layer scroll parallax hero with background depth image, midground copy, and foreground floating dish visual.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["headline"],
+    "properties": {
+      "eyebrow": { "type": "string", "title": "Eyebrow" },
+      "headline": { "type": "string", "title": "Headline" },
+      "subline": { "type": "string", "format": "textarea", "title": "Subline" },
+      "backgroundImage": { "type": "string", "format": "image", "title": "Background Parallax Image" },
+      "floatingImage": { "type": "string", "format": "image", "title": "Foreground Floating Image" },
+      "ctaLabel": { "type": "string", "title": "Primary CTA Label" },
+      "ctaUrl": { "type": "string", "format": "uri", "title": "Primary CTA URL" },
+      "secondaryLabel": { "type": "string", "title": "Secondary CTA Label" },
+      "secondaryUrl": { "type": "string", "format": "uri", "title": "Secondary CTA URL" }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Multi-Layer Depth · Fire & Sea",
+    "headline": "Culinary Craft in Motion.",
+    "subline": "Scroll-driven depth, open-hearth textures, and coastal ingredients plated with modern precision.",
+    "backgroundImage": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1800&q=85",
+    "floatingImage": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1000&q=85",
+    "ctaLabel": "Explore 3D Menu",
+    "ctaUrl": "#menu-3d",
+    "secondaryLabel": "Reserve a Table",
+    "secondaryUrl": "/book-table"
+  }
+}

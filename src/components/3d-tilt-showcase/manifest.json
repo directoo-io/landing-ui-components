@@ -1,0 +1,37 @@
+{
+  "id": "3d-tilt-showcase",
+  "name": "3D Tilt Showcase",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Interactive 3D perspective tilt cards with pointer-tracked specular glare and Z-depth layers.",
+  "propsSchema": {
+    "type": "object",
+    "required": ["heading"],
+    "properties": {
+      "eyebrow": { "type": "string", "title": "Eyebrow" },
+      "heading": { "type": "string", "title": "Heading" },
+      "subtitle": { "type": "string", "format": "textarea", "title": "Subtitle" },
+      "items": {
+        "type": "array",
+        "title": "3D Cards",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string", "title": "Title" },
+            "tag": { "type": "string", "title": "Tag" },
+            "price": { "type": "string", "title": "Price" },
+            "description": { "type": "string", "title": "Description" },
+            "image": { "type": "string", "format": "image", "title": "Image URL" }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Interactive 3D Plates",
+    "heading": "Signature Tasting Plates",
+    "subtitle": "Move across each plate for interactive 3D depth & specular lighting.",
+    "items": []
+  }
+}

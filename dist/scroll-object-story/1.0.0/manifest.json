@@ -1,0 +1,61 @@
+{
+  "id": "scroll-object-story",
+  "name": "Scroll Object Story",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "scroll-object-story/1.0.0/index.js",
+  "description": "Sticky editorial narrative paired with scroll-revealed animated culinary story objects.",
+  "propsSchema": {
+    "type": "object",
+    "required": [
+      "heading"
+    ],
+    "properties": {
+      "eyebrow": {
+        "type": "string",
+        "title": "Eyebrow"
+      },
+      "heading": {
+        "type": "string",
+        "title": "Heading"
+      },
+      "intro": {
+        "type": "string",
+        "format": "textarea",
+        "title": "Introduction"
+      },
+      "objects": {
+        "type": "array",
+        "title": "Story Objects",
+        "items": {
+          "type": "object",
+          "properties": {
+            "step": {
+              "type": "string",
+              "title": "Step Label"
+            },
+            "title": {
+              "type": "string",
+              "title": "Title"
+            },
+            "description": {
+              "type": "string",
+              "title": "Description"
+            },
+            "image": {
+              "type": "string",
+              "format": "image",
+              "title": "Image URL"
+            }
+          }
+        }
+      }
+    }
+  },
+  "defaultProps": {
+    "eyebrow": "Scroll-Driven Craft",
+    "heading": "From Ember to Table",
+    "intro": "Each element arrives in sequence — live-fire preparation, single-origin spice tempering, and coastal plating.",
+    "objects": []
+  }
+}

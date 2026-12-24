@@ -1,0 +1,27 @@
+{
+  "id": "kinetic-marquee-strip",
+  "name": "Kinetic Marquee Strip",
+  "version": "1.0.0",
+  "category": "section",
+  "entry": "index.tsx",
+  "description": "Continuous horizontal kinetic marquee ticker with pause-on-hover and reduced-motion support.",
+  "propsSchema": {
+    "type": "object",
+    "properties": {
+      "items": {
+        "type": "array",
+        "title": "Marquee Items",
+        "items": { "type": "string" }
+      }
+    }
+  },
+  "defaultProps": {
+    "items": [
+      "Open-Hearth Embers",
+      "Line-Caught Coastal Harvest",
+      "Single-Estate Saffron",
+      "Zero Commission Direct Dining",
+      "Sommelier Wine Pairings"
+    ]
+  }
+}
