@@ -19,7 +19,10 @@ export default function StickyReserveBar({
 
   useEffect(() => {
     let footerInView = false;
-    const footerEl = document.querySelector('footer');
+    const footers = document.querySelectorAll('footer');
+    const footerEl =
+      document.querySelector('[data-slot="footer"]') ||
+      (footers.length > 0 ? footers[footers.length - 1] : null);
 
     const updateVisibility = () => {
       setVisible(window.scrollY > 260 && !footerInView);
