@@ -35,6 +35,7 @@ import g,{useState as f}from"react";import{jsx as a,jsxs as r}from"react/jsx-run
 .se-mark {
   width: 38px;
   height: 38px;
+  flex-shrink: 0;
   border-radius: 999px;
   border: 1px solid rgba(229, 169, 60, 0.55);
   display: inline-flex;

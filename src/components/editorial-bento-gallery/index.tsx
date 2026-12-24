@@ -61,19 +61,26 @@ export default function EditorialBentoGallery({
         }}
       >
         {photos.map((photo, idx) => (
-          <button
+          <div
             key={idx}
-            type="button"
+            role="button"
+            tabIndex={0}
             onClick={() => setLightbox(photo)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setLightbox(photo);
+              }
+            }}
             style={{
               position: 'relative',
               padding: 0,
               border: '1px solid var(--card-border, rgba(128,128,128,0.16))',
-              borderRadius: 'var(--radius-card, 1rem)',
+              borderRadius: '16px',
               overflow: 'hidden',
               cursor: 'pointer',
               background: '#141210',
-              aspectRatio: idx === 0 ? '4 / 3' : '4 / 3',
+              aspectRatio: '4 / 3',
               textAlign: 'left',
             }}
           >
@@ -110,7 +117,7 @@ export default function EditorialBentoGallery({
                 <span style={{ fontSize: '0.92rem', fontWeight: 500 }}>{photo.caption}</span>
               )}
             </div>
-          </button>
+          </div>
         ))}
       </div>
 
