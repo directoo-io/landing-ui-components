@@ -1,4 +1,4 @@
-import{useState as g}from"react";import{Fragment as v,jsx as a,jsxs as t}from"react/jsx-runtime";var m=`
+import{useState as m}from"react";import{Fragment as v,jsx as a,jsxs as t}from"react/jsx-runtime";var g=`
 .kp-scope {
   --kp-maroon: #4a0e14;
   --kp-maroon-deep: #2b070b;
@@ -161,13 +161,13 @@ import{useState as g}from"react";import{Fragment as v,jsx as a,jsxs as t}from"re
 }
 .kp-hero {
   position: relative;
-  min-height: 76vh;
+  min-height: clamp(440px, 64vh, 620px);
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  padding: 96px 24px;
+  padding: 56px 24px;
   background: var(--section-bg, radial-gradient(circle at 50% 30%, #64151e 0%, var(--kp-maroon-deep) 78%));
   color: #fbf7ee;
 }
@@ -379,5 +379,5 @@ import{useState as g}from"react";import{Fragment as v,jsx as a,jsxs as t}from"re
   text-decoration: none;
 }
 .kp-ftr a:hover { color: var(--kp-gold); }
-`;function f(){return a("style",{children:m})}function l(e){let[i,o]=g(!1),s=e.brandName||"New Kalingapatnam",d=e.brandSub||"Manikonda \xB7 Hyderabad",c=e.since||"Est. 2025",p=Array.isArray(e.navLinks)?e.navLinks:[{label:"Menu",href:"#menu"},{label:"Our Story",href:"#why"},{label:"Signatures",href:"#menu"},{label:"Reviews",href:"#reviews"}];return t("header",{className:"kp-scope kp-hd",children:[a(f,{}),t("div",{className:"kp-hd-row",children:[a("span",{className:"kp-hd-where",children:d}),t("a",{href:"#top",className:"kp-hd-logo",children:[e.logoUrl&&a("img",{src:e.logoUrl,alt:s}),a("span",{className:"kp-hd-brand",children:s})]}),t("div",{className:"kp-hd-right",children:[a("span",{className:"kp-hd-since",children:c}),e.ctaText&&t("a",{href:e.ctaUrl||"#menu",className:"kp-btn-gold",children:[e.ctaText," \u2192"]}),a("button",{type:"button",className:"kp-hd-burger","aria-label":"Toggle navigation menu","aria-expanded":i,onClick:()=>o(r=>!r),children:i?"\u2715":"\u2630"})]})]}),a("nav",{className:"kp-hd-nav","aria-label":"Main",children:p.map((r,n)=>a("a",{href:r.href||"#",children:r.label},n))}),a("nav",{className:`kp-hd-mobile-drawer ${i?"is-open":""}`,"aria-label":"Mobile navigation",children:p.map((r,n)=>a("a",{href:r.href||"#",onClick:()=>o(!1),children:r.label},n))})]})}import{jsx as k}from"react/jsx-runtime";function h(e){return k(l,{...e})}export{h as default};
+`;function f(){return a("style",{children:g})}function l(e){let[i,o]=m(!1),s=e.brandName||"New Kalingapatnam",d=e.brandSub||"Manikonda \xB7 Hyderabad",c=e.since||"Est. 2025",p=Array.isArray(e.navLinks)?e.navLinks:[{label:"Menu",href:"#menu"},{label:"Our Story",href:"#why"},{label:"Signatures",href:"#menu"},{label:"Reviews",href:"#reviews"}];return t("header",{className:"kp-scope kp-hd",children:[a(f,{}),t("div",{className:"kp-hd-row",children:[a("span",{className:"kp-hd-where",children:d}),t("a",{href:"#top",className:"kp-hd-logo",children:[e.logoUrl&&a("img",{src:e.logoUrl,alt:s}),a("span",{className:"kp-hd-brand",children:s})]}),t("div",{className:"kp-hd-right",children:[a("span",{className:"kp-hd-since",children:c}),e.ctaText&&t("a",{href:e.ctaUrl||"#menu",className:"kp-btn-gold",children:[e.ctaText," \u2192"]}),a("button",{type:"button",className:"kp-hd-burger","aria-label":"Toggle navigation menu","aria-expanded":i,onClick:()=>o(r=>!r),children:i?"\u2715":"\u2630"})]})]}),a("nav",{className:"kp-hd-nav","aria-label":"Main",children:p.map((r,n)=>a("a",{href:r.href||"#",children:r.label},n))}),a("nav",{className:`kp-hd-mobile-drawer ${i?"is-open":""}`,"aria-label":"Mobile navigation",children:p.map((r,n)=>a("a",{href:r.href||"#",onClick:()=>o(!1),children:r.label},n))})]})}import{jsx as k}from"react/jsx-runtime";function h(e){return k(l,{...e})}export{h as default};
 //# sourceMappingURL=index.js.map

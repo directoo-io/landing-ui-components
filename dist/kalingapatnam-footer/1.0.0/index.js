@@ -161,13 +161,13 @@ import{useState as f}from"react";import{Fragment as k,jsx as a,jsxs as r}from"re
 }
 .kp-hero {
   position: relative;
-  min-height: 76vh;
+  min-height: clamp(440px, 64vh, 620px);
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   overflow: hidden;
-  padding: 96px 24px;
+  padding: 56px 24px;
   background: var(--section-bg, radial-gradient(circle at 50% 30%, #64151e 0%, var(--kp-maroon-deep) 78%));
   color: #fbf7ee;
 }

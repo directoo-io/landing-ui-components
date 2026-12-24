@@ -80,7 +80,7 @@ import x,{useState as m}from"react";import{jsx as e,jsxs as i}from"react/jsx-run
 }
 .ak-hero {
   position: relative;
-  padding: 76px 24px 88px;
+  padding: 48px 24px 56px;
   background: var(--section-bg, linear-gradient(135deg, #fdfaf3 0%, #f4ead6 100%));
   overflow: hidden;
 }

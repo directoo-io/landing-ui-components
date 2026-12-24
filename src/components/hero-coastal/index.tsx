@@ -20,11 +20,13 @@ export default function HeroCoastal({
   return (
     <div
       style={{
+        maxWidth: 'var(--section-container-max-width, 1200px)',
+        margin: '0 auto',
         display: 'grid',
         gridTemplateColumns: imageUrl ? 'repeat(auto-fit, minmax(280px, 1fr))' : '1fr',
         gap: '2.5rem',
         alignItems: 'center',
-        padding: '2.5rem 0',
+        padding: '2.5rem 1.5rem 3.25rem',
       }}
     >
       <div>

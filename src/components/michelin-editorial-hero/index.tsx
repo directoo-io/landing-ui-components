@@ -30,7 +30,7 @@ export default function MichelinEditorialHero({
       style={{
         background: 'var(--section-bg, linear-gradient(160deg, #0b0a09 0%, #1c1714 55%, #0f0d0b 100%))',
         color: '#f5efe6',
-        padding: '3rem 1.5rem 5.5rem',
+        padding: '2rem 1.5rem 3.5rem',
         position: 'relative',
         overflow: 'hidden',
       }}
@@ -70,7 +70,7 @@ export default function MichelinEditorialHero({
           margin: '0 auto',
           display: 'flex',
           flexDirection: 'column',
-          gap: '4.5rem',
+          gap: '2.75rem',
         }}
       >
         {/* Corner-pinned micro-bar */}

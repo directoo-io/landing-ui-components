@@ -104,7 +104,7 @@ import d,{useState as c}from"react";import{jsx as a,jsxs as r}from"react/jsx-run
 }
 .se-hero {
   position: relative;
-  padding: 88px 24px;
+  padding: 52px 24px 60px;
   background: var(--section-bg, radial-gradient(circle at 75% 25%, rgba(229, 169, 60, 0.14) 0%, #0b0a09 62%));
   overflow: hidden;
 }

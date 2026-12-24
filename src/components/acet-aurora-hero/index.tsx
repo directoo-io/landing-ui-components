@@ -18,7 +18,7 @@ export default function AuroraHero({
     <section className="acet-wrap">
       <AceternityStyleOnce />
       <div className="acet-aurora-layer" aria-hidden="true" />
-      <div className="acet-container" style={{ textAlign: 'center', paddingTop: 96, paddingBottom: 96 }}>
+      <div className="acet-container" style={{ textAlign: 'center', paddingTop: 64, paddingBottom: 64 }}>
         <span className="acet-eyebrow">✦ {eyebrow}</span>
         <h1 className="acet-h1" style={{ maxWidth: 820, marginInline: 'auto' }}>{headline}</h1>
         <p className="acet-sub" style={{ marginInline: 'auto', marginBottom: 30 }}>{subline}</p>
