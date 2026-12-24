@@ -30,7 +30,7 @@ import b,{useState as m}from"react";import{jsx as a,jsxs as r}from"react/jsx-run
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  color: var(--heading-color, var(--se-ivory));
+  color: var(--se-ivory);
 }
 .se-mark {
   width: 38px;

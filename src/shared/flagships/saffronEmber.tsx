@@ -32,7 +32,7 @@ const SE_CSS = `
   align-items: center;
   gap: 12px;
   text-decoration: none;
-  color: var(--heading-color, var(--se-ivory));
+  color: var(--se-ivory);
 }
 .se-mark {
   width: 38px;
