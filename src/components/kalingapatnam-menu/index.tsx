@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedMenu } from '../../shared/themePresets';
+import { KalingapatnamMenu } from '../../shared/flagships/kalingapatnam';
 
 export default function Component(props: any) {
-  return <ThemedMenu themeKey="kalingapatnam" {...props} />;
+  return <KalingapatnamMenu {...props} />;
 }

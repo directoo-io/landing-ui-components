@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedFooter } from '../../shared/themePresets';
+import { KalingapatnamFooter } from '../../shared/flagships/kalingapatnam';
 
 export default function Component(props: any) {
-  return <ThemedFooter themeKey="kalingapatnam" {...props} />;
+  return <KalingapatnamFooter {...props} />;
 }

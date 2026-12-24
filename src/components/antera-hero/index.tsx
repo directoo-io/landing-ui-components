@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedHero } from '../../shared/themePresets';
+import { AnteraHero } from '../../shared/flagships/antera';
 
 export default function Component(props: any) {
-  return <ThemedHero themeKey="antera" {...props} />;
+  return <AnteraHero {...props} />;
 }

@@ -1,2 +1,234 @@
-import{jsx as r,jsxs as m}from"react/jsx-runtime";var d={antera:{id:"antera",label:"AnTeRa (Warm Cream & Gold)",bg:"#fdfaf3",surface:"#ffffff",primary:"#1c4b27",accent:"#c9a227",text:"#1e1814",muted:"#6b5e54",fontHeading:"'Cormorant Garamond', Georgia, serif",fontBody:"'Plus Jakarta Sans', system-ui, sans-serif"},"saffron-ember":{id:"saffron-ember",label:"Saffron & Ember (Dark Fine Dining)",bg:"#0f0b09",surface:"#1b1410",primary:"#d97706",accent:"#f59e0b",text:"#f6eddc",muted:"#b8a99a",fontHeading:"'Cormorant Garamond', Georgia, serif",fontBody:"'Plus Jakarta Sans', system-ui, sans-serif"},kalingapatnam:{id:"kalingapatnam",label:"New Kalingapatnam (Heritage Maroon & Gold)",bg:"#f7f1e5",surface:"#ffffff",primary:"#6b1d2f",accent:"#d9b45f",text:"#231618",muted:"#6d585a",fontHeading:"'Playfair Display', Georgia, serif",fontBody:"'Jost', system-ui, sans-serif"},"le-tosoro":{id:"le-tosoro",label:"Le Tosoro (Artisanal Espresso)",bg:"#faf5ee",surface:"#ffffff",primary:"#4a2c18",accent:"#c88a4b",text:"#2a1810",muted:"#6d5548",fontHeading:"'Cormorant Garamond', Georgia, serif",fontBody:"'Plus Jakarta Sans', system-ui, sans-serif"},seadock:{id:"seadock",label:"Seadock (Coastal Navy & Gold)",bg:"#081826",surface:"#0e2439",primary:"#e0b251",accent:"#2ea3b7",text:"#f3f7fa",muted:"#9eb5c7",fontHeading:"'Playfair Display', Georgia, serif",fontBody:"'Plus Jakarta Sans', system-ui, sans-serif"},maryadaramanna:{id:"maryadaramanna",label:"Maryadaramanna (Royal Crimson)",bg:"#fff8f0",surface:"#ffffff",primary:"#b91c1c",accent:"#d97706",text:"#1c1917",muted:"#57534e",fontHeading:"'Cormorant Garamond', Georgia, serif",fontBody:"'Plus Jakarta Sans', system-ui, sans-serif"},"refined-one":{id:"refined-one",label:"4M Biryani House (Modern Dark)",bg:"#111827",surface:"#1f2937",primary:"#f59e0b",accent:"#10b981",text:"#f9fafb",muted:"#9ca3af",fontHeading:"'Playfair Display', Georgia, serif",fontBody:"'Inter', system-ui, sans-serif"}};function f({themeKey:t,eyebrow:n,headline:i="Crafted with Heritage & Passion",subline:o="Authentic dishes prepared fresh every day.",ctaText:s="Explore Menu",ctaUrl:l="#menu",heroImage:a}){let e=d[t]||d.antera;return r("section",{style:{background:`var(--section-bg, ${e.bg})`,color:`var(--brand-text, ${e.text})`,padding:"4.5rem 1.5rem",fontFamily:`var(--section-font-family, ${e.fontBody})`},children:m("div",{style:{maxWidth:"var(--section-container-max-width, 1200px)",margin:"0 auto",display:"grid",gridTemplateColumns:a?"repeat(auto-fit, minmax(280px, 1fr))":"1fr",gap:"2.5rem",alignItems:"center"},children:[m("div",{children:[n&&r("span",{style:{display:"inline-block",padding:"0.3rem 0.85rem",borderRadius:"var(--radius-button, 9999px)",background:`color-mix(in srgb, ${e.accent} 20%, transparent)`,color:e.primary,fontSize:"0.75rem",fontWeight:700,letterSpacing:"0.1em",textTransform:"uppercase",marginBottom:"1rem"},children:n}),r("h1",{style:{fontFamily:`var(--section-font-family, ${e.fontHeading})`,fontSize:"var(--section-heading-size, clamp(2.25rem, 5vw, 3.75rem))",fontWeight:"var(--section-heading-weight, 700)",lineHeight:1.08,margin:"0 0 1rem 0",color:`var(--section-heading-color, ${e.text})`},children:i}),o&&r("p",{style:{fontSize:"var(--section-body-size, 1.08rem)",lineHeight:1.65,color:`var(--brand-muted, ${e.muted})`,maxWidth:"600px",margin:"0 0 1.75rem 0"},children:o}),s&&r("a",{href:l,style:{display:"inline-block",background:`var(--btn-bg, ${e.primary})`,color:"var(--btn-text, #ffffff)",padding:"0.85rem 1.85rem",borderRadius:"var(--radius-button, 9999px)",fontWeight:600,textDecoration:"none"},children:s})]}),a&&r("div",{style:{borderRadius:"var(--radius-card, 1rem)",overflow:"hidden"},children:r("img",{src:a,alt:i,style:{width:"100%",height:"360px",objectFit:"cover",display:"block"}})})]})})}import{jsx as g}from"react/jsx-runtime";function c(t){return g(f,{themeKey:"antera",...t})}export{c as default};
+import s,{useState as f}from"react";import{jsx as e,jsxs as r}from"react/jsx-runtime";var d=`
+.ak-scope {
+  --ak-cream: #fdfaf3;
+  --ak-cream-2: #f5efe0;
+  --ak-espresso: #1c1208;
+  --ak-gold: #b47b2b;
+  --ak-gold-light: #d6a456;
+  --ak-muted: #6c5b49;
+  font-family: var(--font-body, 'DM Sans', system-ui, sans-serif);
+  color: var(--body-color, var(--ak-espresso));
+}
+.ak-serif {
+  font-family: var(--font-heading, 'Cormorant Garamond', Georgia, serif);
+}
+.ak-nav {
+  background: var(--section-bg, rgba(253, 250, 243, 0.94));
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(28, 18, 8, 0.08);
+  padding: 14px 24px;
+}
+.ak-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.ak-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--heading-color, var(--ak-espresso));
+}
+.ak-brand img {
+  height: 38px;
+  width: auto;
+  object-fit: contain;
+}
+.ak-brand-name {
+  font-family: var(--font-heading, 'Cormorant Garamond', Georgia, serif);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.ak-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+.ak-links a {
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--body-color, var(--ak-muted));
+  transition: color 0.2s ease;
+}
+.ak-links a:hover { color: var(--ak-gold); }
+@media (max-width: 820px) {
+  .ak-links { display: none; }
+}
+.ak-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border-radius: var(--btn-radius, 999px);
+  background: var(--btn-bg, var(--ak-espresso));
+  color: var(--btn-text, #fdfaf3);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(180, 123, 43, 0.35);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.ak-btn:hover {
+  transform: translateY(-1px);
+  background: var(--btn-bg, var(--ak-gold));
+}
+.ak-hero {
+  position: relative;
+  padding: 76px 24px 88px;
+  background: var(--section-bg, linear-gradient(135deg, #fdfaf3 0%, #f4ead6 100%));
+  overflow: hidden;
+}
+.ak-hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: center;
+  gap: 48px;
+}
+@media (max-width: 900px) {
+  .ak-hero-inner { grid-template-columns: 1fr; }
+}
+.ak-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(180, 123, 43, 0.12);
+  color: var(--ak-gold);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.ak-pulse {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--ak-gold);
+}
+.ak-hero-h {
+  font-family: var(--font-heading, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(2.5rem, 5.2vw, 4.4rem);
+  line-height: 1.05;
+  font-weight: 500;
+  color: var(--heading-color, var(--ak-espresso));
+  margin: 0 0 18px;
+}
+.ak-hero-h em {
+  font-style: italic;
+  color: var(--ak-gold);
+}
+.ak-hero-sub {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body-color, var(--ak-muted));
+  max-width: 520px;
+  margin: 0 0 28px;
+}
+.ak-hero-card {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--card-border, rgba(180, 123, 43, 0.22));
+  border-radius: var(--card-radius, 20px);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(28, 18, 8, 0.1);
+}
+.ak-hero-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+.ak-hero-card-body {
+  padding: 20px 24px;
+}
+.ak-sec {
+  padding: 80px 24px;
+  background: var(--section-bg, var(--ak-cream));
+}
+.ak-sec-warm {
+  padding: 80px 24px;
+  background: var(--section-bg, var(--ak-cream-2));
+}
+.ak-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.ak-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ak-gold);
+  margin-bottom: 10px;
+}
+.ak-title {
+  font-family: var(--font-heading, 'Cormorant Garamond', Georgia, serif);
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.12;
+  font-weight: 500;
+  color: var(--heading-color, var(--ak-espresso));
+  margin: 0 0 14px;
+}
+.ak-title em {
+  font-style: italic;
+  color: var(--ak-gold);
+}
+.ak-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-cols-lg, 3), minmax(0, 1fr));
+  gap: var(--grid-gap, 22px);
+}
+@media (max-width: 900px) {
+  .ak-grid-3 { grid-template-columns: repeat(var(--grid-cols-md, 2), minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .ak-grid-3 { grid-template-columns: repeat(var(--grid-cols-sm, 1), minmax(0, 1fr)); }
+}
+.ak-card {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid var(--card-border, rgba(28, 18, 8, 0.08));
+  border-radius: var(--card-radius, 16px);
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.ak-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(28, 18, 8, 0.08);
+}
+.ak-ftr {
+  background: var(--section-bg, #120b05);
+  color: #f5efe0;
+  padding: 64px 24px 36px;
+}
+.ak-ftr-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 768px) {
+  .ak-ftr-grid { grid-template-columns: 1fr; }
+}
+.ak-ftr a, .ak-ftr span {
+  display: block;
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(245, 239, 224, 0.78);
+  text-decoration: none;
+}
+.ak-ftr a:hover { color: var(--ak-gold-light); }
+`;function l(){return e("style",{children:d})}function n(a){let t=String(a.headline||`Authentic Telugu
+Craft & Kitchen.`).split(/\r?\n|\\n/);return r("section",{className:"ak-scope ak-hero",children:[e(l,{}),r("div",{className:"ak-hero-inner",children:[r("div",{children:[r("div",{className:"ak-badge",children:[e("span",{className:"ak-pulse"}),e("span",{children:a.eyebrow||"Direct Kitchen Ordering"})]}),e("h1",{className:"ak-hero-h",children:t.map((o,i)=>r(s.Fragment,{children:[i===0?e("em",{children:o}):o,i<t.length-1&&e("br",{})]},i))}),e("p",{className:"ak-hero-sub",children:a.subline||"Freshly cooked regional classics delivered straight from our kitchen to your table."}),r("a",{href:a.ctaUrl||"#menu",className:"ak-btn",children:[a.ctaText||"Explore Menu"," \u2192"]})]}),r("div",{className:"ak-hero-card",children:[a.heroImage?e("img",{src:a.heroImage,alt:a.cardName||"Signature Dish"}):e("div",{style:{aspectRatio:"4/3",background:"linear-gradient(135deg, #2a1a0c, #5c3a1a)"}}),r("div",{className:"ak-hero-card-body",children:[e("div",{className:"ak-serif",style:{fontSize:"22px",fontWeight:600,color:"#1c1208"},children:a.cardName||"AnTeRa Signature Kitchen"}),e("div",{style:{fontSize:"13.5px",color:"#6c5b49",marginTop:"4px"},children:a.cardTagline||"Zero platform markups \xB7 Freshly packed"})]})]})]})]})}import{jsx as m}from"react/jsx-runtime";function c(a){return m(n,{...a})}export{c as default};
 //# sourceMappingURL=index.js.map

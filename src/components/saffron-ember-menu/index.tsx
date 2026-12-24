@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedMenu } from '../../shared/themePresets';
+import { SaffronEmberMenu } from '../../shared/flagships/saffronEmber';
 
 export default function Component(props: any) {
-  return <ThemedMenu themeKey="saffron-ember" {...props} />;
+  return <SaffronEmberMenu {...props} />;
 }

@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedMenu } from '../../shared/themePresets';
+import { AnteraMenu } from '../../shared/flagships/antera';
 
 export default function Component(props: any) {
-  return <ThemedMenu themeKey="antera" {...props} />;
+  return <AnteraMenu {...props} />;
 }

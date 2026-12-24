@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedWhyUs } from '../../shared/themePresets';
+import { SaffronEmberWhy } from '../../shared/flagships/saffronEmber';
 
 export default function Component(props: any) {
-  return <ThemedWhyUs themeKey="saffron-ember" {...props} />;
+  return <SaffronEmberWhy {...props} />;
 }

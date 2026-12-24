@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedHeader } from '../../shared/themePresets';
+import { KalingapatnamHeader } from '../../shared/flagships/kalingapatnam';
 
 export default function Component(props: any) {
-  return <ThemedHeader themeKey="kalingapatnam" {...props} />;
+  return <KalingapatnamHeader {...props} />;
 }

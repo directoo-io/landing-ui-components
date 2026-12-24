@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedTestimonials } from '../../shared/themePresets';
+import { SaffronEmberTestimonials } from '../../shared/flagships/saffronEmber';
 
 export default function Component(props: any) {
-  return <ThemedTestimonials themeKey="saffron-ember" {...props} />;
+  return <SaffronEmberTestimonials {...props} />;
 }

@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedFooter } from '../../shared/themePresets';
+import { SaffronEmberFooter } from '../../shared/flagships/saffronEmber';
 
 export default function Component(props: any) {
-  return <ThemedFooter themeKey="saffron-ember" {...props} />;
+  return <SaffronEmberFooter {...props} />;
 }

@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedWhyUs } from '../../shared/themePresets';
+import { AnteraWhy } from '../../shared/flagships/antera';
 
 export default function Component(props: any) {
-  return <ThemedWhyUs themeKey="antera" {...props} />;
+  return <AnteraWhy {...props} />;
 }

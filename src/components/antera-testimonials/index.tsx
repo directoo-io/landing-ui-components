@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedTestimonials } from '../../shared/themePresets';
+import { AnteraTestimonials } from '../../shared/flagships/antera';
 
 export default function Component(props: any) {
-  return <ThemedTestimonials themeKey="antera" {...props} />;
+  return <AnteraTestimonials {...props} />;
 }

@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedHeader } from '../../shared/themePresets';
+import { AnteraHeader } from '../../shared/flagships/antera';
 
 export default function Component(props: any) {
-  return <ThemedHeader themeKey="antera" {...props} />;
+  return <AnteraHeader {...props} />;
 }

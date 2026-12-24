@@ -1,6 +1,6 @@
 import React from 'react';
-import { ThemedHeader } from '../../shared/themePresets';
+import { SaffronEmberHeader } from '../../shared/flagships/saffronEmber';
 
 export default function Component(props: any) {
-  return <ThemedHeader themeKey="saffron-ember" {...props} />;
+  return <SaffronEmberHeader {...props} />;
 }
