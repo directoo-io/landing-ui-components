@@ -16,8 +16,8 @@ export default function CtaBanner({
   return (
     <div
       style={{
-        backgroundColor: 'var(--brand-primary, #b45309)',
-        color: '#ffffff',
+        backgroundColor: 'var(--section-bg, #b45309)',
+        color: 'var(--heading-color, #ffffff)',
         borderRadius: 'var(--radius-card, 1rem)',
         padding: '2.5rem 2rem',
         display: 'flex',
@@ -42,12 +42,15 @@ export default function CtaBanner({
       <a
         href={buttonUrl}
         style={{
-          backgroundColor: '#ffffff',
-          color: 'var(--brand-primary, #b45309)',
+          display: 'inline-block',
+          whiteSpace: 'nowrap',
+          backgroundColor: 'var(--btn-bg, #ffffff)',
+          color: 'var(--btn-text, #b45309)',
           padding: '0.85rem 1.75rem',
-          borderRadius: 'var(--radius-button, 9999px)',
+          borderRadius: 'var(--btn-radius, var(--radius-button, 9999px))',
           fontWeight: 700,
           textDecoration: 'none',
+          boxShadow: '0 4px 14px rgba(0, 0, 0, 0.15)',
         }}
       >
         {buttonLabel}

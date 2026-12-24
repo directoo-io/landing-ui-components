@@ -22,7 +22,7 @@ export default function MenuShowcase({
   const layoutClass = gridMode === 'flex' ? 'platform-flex' : 'platform-grid';
 
   return (
-    <div>
+    <div id="menu">
       <div style={{ marginBottom: '2rem' }}>
         <h2
           style={{

@@ -68,24 +68,27 @@ export default function TastingMenuCourses({
         <div
           style={{
             display: 'flex',
+            flexWrap: 'wrap',
             alignItems: 'center',
-            gap: '0.75rem',
+            gap: '0.45rem',
             backgroundColor: 'var(--brand-surface, #ffffff)',
             border: '1px solid var(--card-border, rgba(0,0,0,0.12))',
-            borderRadius: 'var(--radius-button, 9999px)',
-            padding: '0.35rem 0.5rem',
+            borderRadius: '1.25rem',
+            padding: '0.35rem',
           }}
         >
           <button
             type="button"
+            aria-pressed={!withPairing}
             onClick={() => setWithPairing(false)}
             style={{
-              padding: '0.45rem 1rem',
+              padding: '0.5rem 1rem',
               borderRadius: 'var(--radius-button, 9999px)',
               border: 'none',
               cursor: 'pointer',
               fontSize: '0.78rem',
               fontWeight: 600,
+              whiteSpace: 'nowrap',
               backgroundColor: !withPairing ? 'var(--brand-primary, #b45309)' : 'transparent',
               color: !withPairing ? '#ffffff' : 'var(--brand-text, #1c1917)',
             }}
@@ -94,14 +97,16 @@ export default function TastingMenuCourses({
           </button>
           <button
             type="button"
+            aria-pressed={withPairing}
             onClick={() => setWithPairing(true)}
             style={{
-              padding: '0.45rem 1rem',
+              padding: '0.5rem 1rem',
               borderRadius: 'var(--radius-button, 9999px)',
               border: 'none',
               cursor: 'pointer',
               fontSize: '0.78rem',
               fontWeight: 600,
+              whiteSpace: 'nowrap',
               backgroundColor: withPairing ? 'var(--brand-primary, #b45309)' : 'transparent',
               color: withPairing ? '#ffffff' : 'var(--brand-text, #1c1917)',
             }}
@@ -152,7 +157,7 @@ export default function TastingMenuCourses({
               </p>
             </div>
 
-            {withPairing && course.pairing && (
+            {withPairing && (
               <div
                 style={{
                   paddingTop: '0.85rem',
@@ -162,7 +167,7 @@ export default function TastingMenuCourses({
                   fontWeight: 600,
                 }}
               >
-                🍷 Sommelier Pairing: {course.pairing}
+                🍷 Sommelier Pairing: {course.pairing || 'Curated Reserve Pour'}
               </div>
             )}
           </article>
