@@ -7,6 +7,8 @@ export {
 } from './shared/ThemeProvider';
 export {
   withStyleProps,
+  type CardStyleOverrides,
+  type ComponentStyleOverrides,
   type ComponentStyleProps,
 } from './shared/withStyleProps';
 export {

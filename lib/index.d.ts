@@ -1,5 +1,5 @@
 export { ThemeProvider, type ThemePresetId, type ThemeProviderProps, type ThemeRootStyles, type ThemeTokenOverrides, } from './shared/ThemeProvider';
-export { withStyleProps, type ComponentStyleProps, } from './shared/withStyleProps';
+export { withStyleProps, type CardStyleOverrides, type ComponentStyleOverrides, type ComponentStyleProps, } from './shared/withStyleProps';
 export { THEME_PRESETS, ThemedFooter, ThemedHeader, ThemedHero, ThemedMenu, ThemedTestimonials, ThemedWhyUs, type ThemePresetSpec, } from './shared/themePresets';
 export * from './entries/effects';
 export * from './entries/sections';
