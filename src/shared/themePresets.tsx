@@ -1,4 +1,5 @@
 import React from 'react';
+import { appendBookingLinks, type BookingNavProps } from './bookingLinks';
 
 export interface ThemePresetSpec {
   id: string;
@@ -106,14 +107,24 @@ export function ThemedHeader({
   tagline,
   ctaLabel = 'Order Now',
   ctaUrl = '#menu',
+  basePath,
+  enableTableBooking,
+  enableCateringBooking,
+  enableFranchiseBooking,
 }: {
   themeKey: string;
   brandName?: string;
   tagline?: string;
   ctaLabel?: string;
   ctaUrl?: string;
-}) {
+} & BookingNavProps) {
   const t = THEME_PRESETS[themeKey] || THEME_PRESETS.antera;
+  const bookingLinks = appendBookingLinks([], {
+    basePath,
+    enableTableBooking,
+    enableCateringBooking,
+    enableFranchiseBooking,
+  });
   return (
     <header
       style={{
@@ -147,20 +158,41 @@ export function ThemedHeader({
           </div>
           {tagline && <div style={{ fontSize: '0.75rem', color: t.muted }}>{tagline}</div>}
         </div>
-        <a
-          href={ctaUrl}
-          style={{
-            background: `var(--btn-bg, ${t.primary})`,
-            color: `var(--btn-text, #ffffff)`,
-            padding: '0.6rem 1.25rem',
-            borderRadius: 'var(--radius-button, 9999px)',
-            fontSize: '0.85rem',
-            fontWeight: 600,
-            textDecoration: 'none',
-          }}
-        >
-          {ctaLabel}
-        </a>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
+          {bookingLinks.length > 0 && (
+            <nav style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+              {bookingLinks.map((l) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  style={{
+                    color: `var(--brand-text, ${t.text})`,
+                    fontSize: '0.82rem',
+                    fontWeight: 600,
+                    textDecoration: 'none',
+                    opacity: 0.85,
+                  }}
+                >
+                  {l.label}
+                </a>
+              ))}
+            </nav>
+          )}
+          <a
+            href={ctaUrl}
+            style={{
+              background: `var(--btn-bg, ${t.primary})`,
+              color: `var(--btn-text, #ffffff)`,
+              padding: '0.6rem 1.25rem',
+              borderRadius: 'var(--radius-button, 9999px)',
+              fontSize: '0.85rem',
+              fontWeight: 600,
+              textDecoration: 'none',
+            }}
+          >
+            {ctaLabel}
+          </a>
+        </div>
       </div>
     </header>
   );
@@ -448,13 +480,23 @@ export function ThemedFooter({
   brandName = 'Restaurant Brand',
   copyright = '© 2026 All rights reserved.',
   address,
+  basePath,
+  enableTableBooking,
+  enableCateringBooking,
+  enableFranchiseBooking,
 }: {
   themeKey: string;
   brandName?: string;
   copyright?: string;
   address?: string;
-}) {
+} & BookingNavProps) {
   const t = THEME_PRESETS[themeKey] || THEME_PRESETS.antera;
+  const bookingLinks = appendBookingLinks([], {
+    basePath,
+    enableTableBooking,
+    enableCateringBooking,
+    enableFranchiseBooking,
+  });
   return (
     <footer
       style={{
@@ -480,6 +522,15 @@ export function ThemedFooter({
           <strong style={{ fontFamily: t.fontHeading, fontSize: '1.1rem', color: t.primary }}>{brandName}</strong>
           <div style={{ color: t.muted, marginTop: '0.25rem' }}>{copyright}</div>
         </div>
+        {bookingLinks.length > 0 && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+            {bookingLinks.map((l) => (
+              <a key={l.href} href={l.href} style={{ color: t.muted, textDecoration: 'none' }}>
+                {l.label}
+              </a>
+            ))}
+          </div>
+        )}
         {address && <div style={{ color: t.muted }}>{address}</div>}
       </div>
     </footer>

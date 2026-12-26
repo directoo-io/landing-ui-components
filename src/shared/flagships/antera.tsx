@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { appendBookingLinks } from '../bookingLinks';
 
 const AK_CSS = `
 .ak-scope {
@@ -239,13 +240,14 @@ function StyleTag() {
 
 export function AnteraHeader(props: any) {
   const brandName = props.brandName || 'AnTeRa Kitchen & Bar';
-  const navLinks = Array.isArray(props.navLinks)
+  const baseLinks = Array.isArray(props.navLinks)
     ? props.navLinks
     : [
         { label: 'Why Direct', href: '#why' },
         { label: 'Menu', href: '#menu' },
         { label: 'Reviews', href: '#reviews' },
       ];
+  const navLinks = appendBookingLinks(baseLinks, props);
   return (
     <nav className="ak-scope ak-nav">
       <StyleTag />
@@ -459,13 +461,14 @@ export function AnteraTestimonials(props: any) {
 
 export function AnteraFooter(props: any) {
   const brandName = props.brandName || 'AnTeRa Kitchen & Bar';
-  const navLinks = Array.isArray(props.navLinks)
+  const baseLinks = Array.isArray(props.navLinks)
     ? props.navLinks
     : [
         { label: 'Why Direct', href: '#why' },
         { label: 'Menu', href: '#menu' },
         { label: 'Reviews', href: '#reviews' },
       ];
+  const navLinks = appendBookingLinks(baseLinks, props);
   return (
     <footer className="ak-scope ak-ftr">
       <StyleTag />

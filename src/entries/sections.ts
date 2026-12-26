@@ -1,4 +1,5 @@
 import { withStyleProps } from '../shared/withStyleProps';
+import RawBookingForm from '../components/booking-form/index';
 import RawChefsTableStory from '../components/chefs-table-story/index';
 import RawCtaBanner from '../components/cta-banner/index';
 import RawEditorialBentoGallery from '../components/editorial-bento-gallery/index';
@@ -14,6 +15,7 @@ import RawTestimonialStrip from '../components/testimonial-strip/index';
 import RawTilt3dShowcase from '../components/3d-tilt-showcase/index';
 import RawVisitConciergeStrip from '../components/visit-concierge-strip/index';
 
+export const BookingForm = withStyleProps(RawBookingForm, 'BookingForm');
 export const ChefsTableStory = withStyleProps(RawChefsTableStory, 'ChefsTableStory');
 export const CtaBanner = withStyleProps(RawCtaBanner, 'CtaBanner');
 export const EditorialBentoGallery = withStyleProps(RawEditorialBentoGallery, 'EditorialBentoGallery');

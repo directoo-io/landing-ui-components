@@ -1,4 +1,4 @@
-import k,{useState as S}from"react";import{jsx as n,jsxs as o}from"react/jsx-runtime";var x=`
+import N,{useState as S}from"react";import{jsx as n,jsxs as o}from"react/jsx-runtime";var x=`
 .se-scope {
   --se-obsidian: #0b0a09;
   --se-charcoal: #141210;

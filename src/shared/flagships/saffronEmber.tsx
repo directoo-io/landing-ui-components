@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { appendBookingLinks } from '../bookingLinks';
 
 const SE_CSS = `
 .se-scope {
@@ -269,13 +270,14 @@ function StyleTag() {
 
 export function SaffronEmberHeader(props: any) {
   const brandName = props.brandName || 'Saffron & Ember';
-  const navLinks = Array.isArray(props.navLinks)
+  const baseLinks = Array.isArray(props.navLinks)
     ? props.navLinks
     : [
         { label: 'Philosophy', href: '#why' },
         { label: 'Menu', href: '#menu' },
         { label: 'Reviews', href: '#reviews' },
       ];
+  const navLinks = appendBookingLinks(baseLinks, props);
   return (
     <header className="se-scope se-nav">
       <StyleTag />
@@ -542,13 +544,14 @@ export function SaffronEmberTestimonials(props: any) {
 
 export function SaffronEmberFooter(props: any) {
   const brandName = props.brandName || 'Saffron & Ember';
-  const navLinks = Array.isArray(props.navLinks)
+  const baseLinks = Array.isArray(props.navLinks)
     ? props.navLinks
     : [
         { label: 'Philosophy', href: '#why' },
         { label: 'Menu', href: '#menu' },
         { label: 'Reviews', href: '#reviews' },
       ];
+  const navLinks = appendBookingLinks(baseLinks, props);
   return (
     <footer className="se-scope se-ftr">
       <StyleTag />

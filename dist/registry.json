@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:29:13.198Z",
+  "generatedAt": "2026-12-26T09:39:51.482Z",
   "components": [
     {
       "id": "3d-tilt-showcase",
@@ -790,6 +790,44 @@
           }
         ]
       }
+    },
+    {
+      "id": "booking-form",
+      "name": "Booking & Enquiry Form",
+      "version": "1.0.0",
+      "category": "section",
+      "propsSchema": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "title": "Booking Type",
+            "default": "catering"
+          },
+          "brandName": {
+            "type": "string",
+            "title": "Brand Name",
+            "default": "Restaurant"
+          },
+          "whatsappNumber": {
+            "type": "string",
+            "title": "Owner WhatsApp Number",
+            "default": "8686922038"
+          },
+          "tagline": {
+            "type": "string",
+            "title": "Tagline",
+            "default": "Direct Reservations · Zero Commission"
+          }
+        }
+      },
+      "defaultProps": {
+        "type": "catering",
+        "brandName": "Restaurant",
+        "whatsappNumber": "8686922038",
+        "tagline": "Direct Reservations · Zero Commission"
+      },
+      "entry": "booking-form/1.0.0/index.js"
     },
     {
       "id": "chefs-table-story",

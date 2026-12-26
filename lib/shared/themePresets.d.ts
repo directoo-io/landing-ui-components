@@ -1,4 +1,5 @@
 import React from 'react';
+import { type BookingNavProps } from './bookingLinks';
 export interface ThemePresetSpec {
     id: string;
     label: string;
@@ -12,13 +13,13 @@ export interface ThemePresetSpec {
     fontBody: string;
 }
 export declare const THEME_PRESETS: Record<string, ThemePresetSpec>;
-export declare function ThemedHeader({ themeKey, brandName, tagline, ctaLabel, ctaUrl, }: {
+export declare function ThemedHeader({ themeKey, brandName, tagline, ctaLabel, ctaUrl, basePath, enableTableBooking, enableCateringBooking, enableFranchiseBooking, }: {
     themeKey: string;
     brandName?: string;
     tagline?: string;
     ctaLabel?: string;
     ctaUrl?: string;
-}): React.JSX.Element;
+} & BookingNavProps): React.JSX.Element;
 export declare function ThemedHero({ themeKey, eyebrow, headline, subline, ctaText, ctaUrl, heroImage, }: {
     themeKey: string;
     eyebrow?: string;
@@ -61,10 +62,10 @@ export declare function ThemedTestimonials({ themeKey, heading, reviews, }: {
         role?: string;
     }>;
 }): React.JSX.Element;
-export declare function ThemedFooter({ themeKey, brandName, copyright, address, }: {
+export declare function ThemedFooter({ themeKey, brandName, copyright, address, basePath, enableTableBooking, enableCateringBooking, enableFranchiseBooking, }: {
     themeKey: string;
     brandName?: string;
     copyright?: string;
     address?: string;
-}): React.JSX.Element;
+} & BookingNavProps): React.JSX.Element;
 //# sourceMappingURL=themePresets.d.ts.map

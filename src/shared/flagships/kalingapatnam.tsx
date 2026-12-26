@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { appendBookingLinks } from '../bookingLinks';
 
 const KP_CSS = `
 .kp-scope {
@@ -643,13 +644,14 @@ export function KalingapatnamTestimonials(props: any) {
 
 export function KalingapatnamFooter(props: any) {
   const brandName = props.brandName || 'New Kalingapatnam Restaurant';
-  const navLinks = Array.isArray(props.navLinks)
+  const baseLinks = Array.isArray(props.navLinks)
     ? props.navLinks
     : [
         { label: 'Menu', href: '#menu' },
         { label: 'Our Story', href: '#why' },
         { label: 'Reviews', href: '#reviews' },
       ];
+  const navLinks = appendBookingLinks(baseLinks, props);
   return (
     <footer className="kp-scope kp-ftr">
       <StyleTag />

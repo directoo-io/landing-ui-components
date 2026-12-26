@@ -1,3 +1,4 @@
+export declare const BookingForm: import("react").ComponentType<import("../components/booking-form/index").BookingFormProps & import("..").ComponentStyleProps>;
 export declare const ChefsTableStory: import("react").ComponentType<import("../components/chefs-table-story/index").ChefsTableStoryProps & import("..").ComponentStyleProps>;
 export declare const CtaBanner: import("react").ComponentType<import("../components/cta-banner/index").CtaBannerProps & import("..").ComponentStyleProps>;
 export declare const EditorialBentoGallery: import("react").ComponentType<import("../components/editorial-bento-gallery/index").EditorialBentoGalleryProps & import("..").ComponentStyleProps>;
