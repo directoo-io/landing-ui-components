@@ -1,7 +1,7 @@
-export { default as AnteraHeader } from '../../components/antera-header/index';
-export { default as AnteraHero } from '../../components/antera-hero/index';
-export { default as AnteraWhy } from '../../components/antera-why/index';
-export { default as AnteraMenu } from '../../components/antera-menu/index';
-export { default as AnteraTestimonials } from '../../components/antera-testimonials/index';
-export { default as AnteraFooter } from '../../components/antera-footer/index';
+export declare const AnteraHeader: import("react").ComponentType<any>;
+export declare const AnteraHero: import("react").ComponentType<any>;
+export declare const AnteraWhy: import("react").ComponentType<any>;
+export declare const AnteraMenu: import("react").ComponentType<any>;
+export declare const AnteraTestimonials: import("react").ComponentType<any>;
+export declare const AnteraFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=antera.d.ts.map

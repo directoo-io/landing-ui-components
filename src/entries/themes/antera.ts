@@ -1,6 +1,14 @@
-export { default as AnteraHeader } from '../../components/antera-header/index';
-export { default as AnteraHero } from '../../components/antera-hero/index';
-export { default as AnteraWhy } from '../../components/antera-why/index';
-export { default as AnteraMenu } from '../../components/antera-menu/index';
-export { default as AnteraTestimonials } from '../../components/antera-testimonials/index';
-export { default as AnteraFooter } from '../../components/antera-footer/index';
+import { withStyleProps } from '../../shared/withStyleProps';
+import RawAnteraHeader from '../../components/antera-header/index';
+import RawAnteraHero from '../../components/antera-hero/index';
+import RawAnteraWhy from '../../components/antera-why/index';
+import RawAnteraMenu from '../../components/antera-menu/index';
+import RawAnteraTestimonials from '../../components/antera-testimonials/index';
+import RawAnteraFooter from '../../components/antera-footer/index';
+
+export const AnteraHeader = withStyleProps(RawAnteraHeader, 'AnteraHeader');
+export const AnteraHero = withStyleProps(RawAnteraHero, 'AnteraHero');
+export const AnteraWhy = withStyleProps(RawAnteraWhy, 'AnteraWhy');
+export const AnteraMenu = withStyleProps(RawAnteraMenu, 'AnteraMenu');
+export const AnteraTestimonials = withStyleProps(RawAnteraTestimonials, 'AnteraTestimonials');
+export const AnteraFooter = withStyleProps(RawAnteraFooter, 'AnteraFooter');

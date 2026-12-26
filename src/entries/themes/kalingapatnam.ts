@@ -1,6 +1,14 @@
-export { default as KalingapatnamHeader } from '../../components/kalingapatnam-header/index';
-export { default as KalingapatnamHero } from '../../components/kalingapatnam-hero/index';
-export { default as KalingapatnamWhy } from '../../components/kalingapatnam-why/index';
-export { default as KalingapatnamMenu } from '../../components/kalingapatnam-menu/index';
-export { default as KalingapatnamTestimonials } from '../../components/kalingapatnam-testimonials/index';
-export { default as KalingapatnamFooter } from '../../components/kalingapatnam-footer/index';
+import { withStyleProps } from '../../shared/withStyleProps';
+import RawKalingapatnamHeader from '../../components/kalingapatnam-header/index';
+import RawKalingapatnamHero from '../../components/kalingapatnam-hero/index';
+import RawKalingapatnamWhy from '../../components/kalingapatnam-why/index';
+import RawKalingapatnamMenu from '../../components/kalingapatnam-menu/index';
+import RawKalingapatnamTestimonials from '../../components/kalingapatnam-testimonials/index';
+import RawKalingapatnamFooter from '../../components/kalingapatnam-footer/index';
+
+export const KalingapatnamHeader = withStyleProps(RawKalingapatnamHeader, 'KalingapatnamHeader');
+export const KalingapatnamHero = withStyleProps(RawKalingapatnamHero, 'KalingapatnamHero');
+export const KalingapatnamWhy = withStyleProps(RawKalingapatnamWhy, 'KalingapatnamWhy');
+export const KalingapatnamMenu = withStyleProps(RawKalingapatnamMenu, 'KalingapatnamMenu');
+export const KalingapatnamTestimonials = withStyleProps(RawKalingapatnamTestimonials, 'KalingapatnamTestimonials');
+export const KalingapatnamFooter = withStyleProps(RawKalingapatnamFooter, 'KalingapatnamFooter');

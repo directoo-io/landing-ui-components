@@ -6,6 +6,10 @@ export {
   type ThemeTokenOverrides,
 } from './shared/ThemeProvider';
 export {
+  withStyleProps,
+  type ComponentStyleProps,
+} from './shared/withStyleProps';
+export {
   THEME_PRESETS,
   ThemedFooter,
   ThemedHeader,

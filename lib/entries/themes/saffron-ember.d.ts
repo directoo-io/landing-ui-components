@@ -1,7 +1,7 @@
-export { default as SaffronEmberHeader } from '../../components/saffron-ember-header/index';
-export { default as SaffronEmberHero } from '../../components/saffron-ember-hero/index';
-export { default as SaffronEmberWhy } from '../../components/saffron-ember-why/index';
-export { default as SaffronEmberMenu } from '../../components/saffron-ember-menu/index';
-export { default as SaffronEmberTestimonials } from '../../components/saffron-ember-testimonials/index';
-export { default as SaffronEmberFooter } from '../../components/saffron-ember-footer/index';
+export declare const SaffronEmberHeader: import("react").ComponentType<any>;
+export declare const SaffronEmberHero: import("react").ComponentType<any>;
+export declare const SaffronEmberWhy: import("react").ComponentType<any>;
+export declare const SaffronEmberMenu: import("react").ComponentType<any>;
+export declare const SaffronEmberTestimonials: import("react").ComponentType<any>;
+export declare const SaffronEmberFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=saffron-ember.d.ts.map

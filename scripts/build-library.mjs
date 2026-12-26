@@ -49,7 +49,15 @@ for (const folder of componentFolders) {
   fs.mkdirSync(outDir, { recursive: true });
 
   await esbuild.build({
-    entryPoints: [entryPath],
+    stdin: {
+      contents: `
+        import RawComponent from './index.tsx';
+        import { withStyleProps } from '../../shared/withStyleProps';
+        export default withStyleProps(RawComponent);
+      `,
+      resolveDir: compDir,
+      loader: 'tsx',
+    },
     bundle: true,
     format: 'esm',
     jsx: 'automatic',

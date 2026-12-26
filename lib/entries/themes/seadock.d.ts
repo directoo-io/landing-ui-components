@@ -1,7 +1,7 @@
-export { default as SeadockHeader } from '../../components/seadock-header/index';
-export { default as SeadockHero } from '../../components/seadock-hero/index';
-export { default as SeadockWhy } from '../../components/seadock-why/index';
-export { default as SeadockMenu } from '../../components/seadock-menu/index';
-export { default as SeadockTestimonials } from '../../components/seadock-testimonials/index';
-export { default as SeadockFooter } from '../../components/seadock-footer/index';
+export declare const SeadockHeader: import("react").ComponentType<any>;
+export declare const SeadockHero: import("react").ComponentType<any>;
+export declare const SeadockWhy: import("react").ComponentType<any>;
+export declare const SeadockMenu: import("react").ComponentType<any>;
+export declare const SeadockTestimonials: import("react").ComponentType<any>;
+export declare const SeadockFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=seadock.d.ts.map

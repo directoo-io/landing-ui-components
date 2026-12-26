@@ -1,7 +1,7 @@
-export { default as MaryadaramannaHeader } from '../../components/maryadaramanna-header/index';
-export { default as MaryadaramannaHero } from '../../components/maryadaramanna-hero/index';
-export { default as MaryadaramannaWhy } from '../../components/maryadaramanna-why/index';
-export { default as MaryadaramannaMenu } from '../../components/maryadaramanna-menu/index';
-export { default as MaryadaramannaTestimonials } from '../../components/maryadaramanna-testimonials/index';
-export { default as MaryadaramannaFooter } from '../../components/maryadaramanna-footer/index';
+export declare const MaryadaramannaHeader: import("react").ComponentType<any>;
+export declare const MaryadaramannaHero: import("react").ComponentType<any>;
+export declare const MaryadaramannaWhy: import("react").ComponentType<any>;
+export declare const MaryadaramannaMenu: import("react").ComponentType<any>;
+export declare const MaryadaramannaTestimonials: import("react").ComponentType<any>;
+export declare const MaryadaramannaFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=maryadaramanna.d.ts.map

@@ -1,12 +1,87 @@
-export { default as Acet3dGallery } from '../components/acet-3d-gallery/index';
-export { default as AcetAuroraHero } from '../components/acet-aurora-hero/index';
-export { default as AcetBentoGrid } from '../components/acet-bento-grid/index';
-export { default as AcetGlowCards } from '../components/acet-glow-cards/index';
-export { default as AcetLampHero } from '../components/acet-lamp-hero/index';
-export { default as AcetMovingCards } from '../components/acet-moving-cards/index';
-export { default as AcetSpotlightHero } from '../components/acet-spotlight-hero/index';
-export { default as MagicBorderBeam } from '../components/magic-border-beam/index';
-export { default as MagicNumberTicker } from '../components/magic-number-ticker/index';
-export { default as MagicShimmerCta } from '../components/magic-shimmer-cta/index';
+export declare const Acet3dGallery: import("react").ComponentType<{
+    label?: string;
+    title?: string;
+    items?: Array<{
+        label?: string;
+        title?: string;
+        image?: string;
+        src?: string;
+    }>;
+} & import("..").ComponentStyleProps>;
+export declare const AcetAuroraHero: import("react").ComponentType<{
+    eyebrow?: string;
+    headline?: string;
+    subline?: string;
+    ctaText?: string;
+    ctaUrl?: string;
+} & import("..").ComponentStyleProps>;
+export declare const AcetBentoGrid: import("react").ComponentType<{
+    label?: string;
+    title?: string;
+    subtitle?: string;
+    items?: Array<{
+        title?: string;
+        name?: string;
+        desc?: string;
+        description?: string;
+        image?: string;
+        badge?: string;
+    }>;
+} & import("..").ComponentStyleProps>;
+export declare const AcetGlowCards: import("react").ComponentType<{
+    label?: string;
+    title?: string;
+    cards?: Array<{
+        title: string;
+        desc?: string;
+        description?: string;
+        icon?: string;
+    }>;
+} & import("..").ComponentStyleProps>;
+export declare const AcetLampHero: import("react").ComponentType<{
+    eyebrow?: string;
+    headline?: string;
+    subline?: string;
+    ctaText?: string;
+    ctaUrl?: string;
+} & import("..").ComponentStyleProps>;
+export declare const AcetMovingCards: import("react").ComponentType<{
+    label?: string;
+    title?: string;
+    items?: Array<{
+        text?: string;
+        quote?: string;
+        author?: string;
+        role?: string;
+    }>;
+} & import("..").ComponentStyleProps>;
+export declare const AcetSpotlightHero: import("react").ComponentType<{
+    eyebrow?: string;
+    headline?: string;
+    subline?: string;
+    ctaText?: string;
+    ctaUrl?: string;
+    heroImage?: string;
+} & import("..").ComponentStyleProps>;
+export declare const MagicBorderBeam: import("react").ComponentType<{
+    label?: string;
+    title?: string;
+    subtitle?: string;
+    ctaText?: string;
+    ctaUrl?: string;
+} & import("..").ComponentStyleProps>;
+export declare const MagicNumberTicker: import("react").ComponentType<{
+    stats?: Array<{
+        value: string;
+        label: string;
+    }>;
+} & import("..").ComponentStyleProps>;
+export declare const MagicShimmerCta: import("react").ComponentType<{
+    eyebrow?: string;
+    title?: string;
+    subtitle?: string;
+    ctaText?: string;
+    ctaUrl?: string;
+} & import("..").ComponentStyleProps>;
 export { ACETERNITY_CSS, AceternityStyleOnce } from '../shared/aceternityStyles';
 //# sourceMappingURL=effects.d.ts.map

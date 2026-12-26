@@ -1,7 +1,7 @@
-export { default as LeTosoroHeader } from '../../components/le-tosoro-header/index';
-export { default as LeTosoroHero } from '../../components/le-tosoro-hero/index';
-export { default as LeTosoroWhy } from '../../components/le-tosoro-why/index';
-export { default as LeTosoroMenu } from '../../components/le-tosoro-menu/index';
-export { default as LeTosoroTestimonials } from '../../components/le-tosoro-testimonials/index';
-export { default as LeTosoroFooter } from '../../components/le-tosoro-footer/index';
+export declare const LeTosoroHeader: import("react").ComponentType<any>;
+export declare const LeTosoroHero: import("react").ComponentType<any>;
+export declare const LeTosoroWhy: import("react").ComponentType<any>;
+export declare const LeTosoroMenu: import("react").ComponentType<any>;
+export declare const LeTosoroTestimonials: import("react").ComponentType<any>;
+export declare const LeTosoroFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=le-tosoro.d.ts.map

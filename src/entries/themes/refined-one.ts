@@ -1,6 +1,14 @@
-export { default as RefinedOneHeader } from '../../components/refined-one-header/index';
-export { default as RefinedOneHero } from '../../components/refined-one-hero/index';
-export { default as RefinedOneWhy } from '../../components/refined-one-why/index';
-export { default as RefinedOneMenu } from '../../components/refined-one-menu/index';
-export { default as RefinedOneTestimonials } from '../../components/refined-one-testimonials/index';
-export { default as RefinedOneFooter } from '../../components/refined-one-footer/index';
+import { withStyleProps } from '../../shared/withStyleProps';
+import RawRefinedOneHeader from '../../components/refined-one-header/index';
+import RawRefinedOneHero from '../../components/refined-one-hero/index';
+import RawRefinedOneWhy from '../../components/refined-one-why/index';
+import RawRefinedOneMenu from '../../components/refined-one-menu/index';
+import RawRefinedOneTestimonials from '../../components/refined-one-testimonials/index';
+import RawRefinedOneFooter from '../../components/refined-one-footer/index';
+
+export const RefinedOneHeader = withStyleProps(RawRefinedOneHeader, 'RefinedOneHeader');
+export const RefinedOneHero = withStyleProps(RawRefinedOneHero, 'RefinedOneHero');
+export const RefinedOneWhy = withStyleProps(RawRefinedOneWhy, 'RefinedOneWhy');
+export const RefinedOneMenu = withStyleProps(RawRefinedOneMenu, 'RefinedOneMenu');
+export const RefinedOneTestimonials = withStyleProps(RawRefinedOneTestimonials, 'RefinedOneTestimonials');
+export const RefinedOneFooter = withStyleProps(RawRefinedOneFooter, 'RefinedOneFooter');

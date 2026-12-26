@@ -1,7 +1,7 @@
-export { default as KalingapatnamHeader } from '../../components/kalingapatnam-header/index';
-export { default as KalingapatnamHero } from '../../components/kalingapatnam-hero/index';
-export { default as KalingapatnamWhy } from '../../components/kalingapatnam-why/index';
-export { default as KalingapatnamMenu } from '../../components/kalingapatnam-menu/index';
-export { default as KalingapatnamTestimonials } from '../../components/kalingapatnam-testimonials/index';
-export { default as KalingapatnamFooter } from '../../components/kalingapatnam-footer/index';
+export declare const KalingapatnamHeader: import("react").ComponentType<any>;
+export declare const KalingapatnamHero: import("react").ComponentType<any>;
+export declare const KalingapatnamWhy: import("react").ComponentType<any>;
+export declare const KalingapatnamMenu: import("react").ComponentType<any>;
+export declare const KalingapatnamTestimonials: import("react").ComponentType<any>;
+export declare const KalingapatnamFooter: import("react").ComponentType<any>;
 //# sourceMappingURL=kalingapatnam.d.ts.map
