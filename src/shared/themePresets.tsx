@@ -107,6 +107,7 @@ export function ThemedHeader({
   tagline,
   ctaLabel = 'Order Now',
   ctaUrl = '#menu',
+  homeUrl,
   basePath,
   enableTableBooking,
   enableCateringBooking,
@@ -117,6 +118,7 @@ export function ThemedHeader({
   tagline?: string;
   ctaLabel?: string;
   ctaUrl?: string;
+  homeUrl?: string;
 } & BookingNavProps) {
   const t = THEME_PRESETS[themeKey] || THEME_PRESETS.antera;
   const bookingLinks = appendBookingLinks([], {
@@ -145,7 +147,7 @@ export function ThemedHeader({
           gap: '1rem',
         }}
       >
-        <div>
+        <a href={homeUrl || '#top'} style={{ textDecoration: 'none', color: 'inherit' }}>
           <div
             style={{
               fontFamily: `var(--section-font-family, ${t.fontHeading})`,
@@ -157,7 +159,7 @@ export function ThemedHeader({
             {brandName}
           </div>
           {tagline && <div style={{ fontSize: '0.75rem', color: t.muted }}>{tagline}</div>}
-        </div>
+        </a>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
           {bookingLinks.length > 0 && (
             <nav style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>

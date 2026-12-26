@@ -13,12 +13,13 @@ export interface ThemePresetSpec {
     fontBody: string;
 }
 export declare const THEME_PRESETS: Record<string, ThemePresetSpec>;
-export declare function ThemedHeader({ themeKey, brandName, tagline, ctaLabel, ctaUrl, basePath, enableTableBooking, enableCateringBooking, enableFranchiseBooking, }: {
+export declare function ThemedHeader({ themeKey, brandName, tagline, ctaLabel, ctaUrl, homeUrl, basePath, enableTableBooking, enableCateringBooking, enableFranchiseBooking, }: {
     themeKey: string;
     brandName?: string;
     tagline?: string;
     ctaLabel?: string;
     ctaUrl?: string;
+    homeUrl?: string;
 } & BookingNavProps): React.JSX.Element;
 export declare function ThemedHero({ themeKey, eyebrow, headline, subline, ctaText, ctaUrl, heroImage, }: {
     themeKey: string;

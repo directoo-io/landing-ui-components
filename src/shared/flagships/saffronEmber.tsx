@@ -282,7 +282,7 @@ export function SaffronEmberHeader(props: any) {
     <header className="se-scope se-nav">
       <StyleTag />
       <div className="se-nav-inner">
-        <a href="#top" className="se-brand">
+        <a href={props.homeUrl || '#top'} className="se-brand">
           {props.logoUrl ? (
             <img src={props.logoUrl} alt={brandName} style={{ height: '38px', objectFit: 'contain' }} />
           ) : (

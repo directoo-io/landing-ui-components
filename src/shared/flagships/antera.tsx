@@ -252,7 +252,7 @@ export function AnteraHeader(props: any) {
     <nav className="ak-scope ak-nav">
       <StyleTag />
       <div className="ak-nav-inner">
-        <a href="#top" className="ak-brand">
+        <a href={props.homeUrl || '#top'} className="ak-brand">
           {props.logoUrl && <img src={props.logoUrl} alt={brandName} />}
           <span className="ak-brand-name">{brandName}</span>
         </a>
