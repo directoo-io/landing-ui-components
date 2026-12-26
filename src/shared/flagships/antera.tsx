@@ -357,7 +357,7 @@ export function AnteraMenu(props: any) {
         { name: 'Avakaya Paneer Tikka', price: '₹325', category: 'Starters', veg: true, description: 'Char-grilled cottage cheese glazed with house mango pickle spice.' },
         { name: 'Natu Kodi Fry', price: '₹410', category: 'Starters', veg: false, description: 'Slow-roasted country chicken with curry leaves and cracked pepper.' },
       ];
-  const categories = ['All', ...Array.from(new Set(items.map((i: any) => i.category).filter(Boolean)))];
+  const categories: string[] = ['All', ...Array.from(new Set<string>(items.map((i: any) => i.category).filter(Boolean)))];
   const [activeCat, setActiveCat] = useState('All');
   const visible = activeCat === 'All' ? items : items.filter((i: any) => i.category === activeCat);
 

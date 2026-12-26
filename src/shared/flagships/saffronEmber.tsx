@@ -434,7 +434,7 @@ export function SaffronEmberMenu(props: any) {
         { name: 'Charred Burrata Kulcha', category: 'Breads', price: '₹440', description: 'Blistered sourdough flatbread topped with truffle oil and chili.' },
         { name: 'Ember-Roasted Cauliflower', category: 'Plates', price: '₹390', description: 'Tahini saffron glaze, toasted pine nuts, and pomegranate.' },
       ];
-  const categories = ['All', ...Array.from(new Set(items.map((i: any) => i.category).filter(Boolean)))];
+  const categories: string[] = ['All', ...Array.from(new Set<string>(items.map((i: any) => i.category).filter(Boolean)))];
   const [cat, setCat] = useState('All');
   const filtered = cat === 'All' ? items : items.filter((i: any) => i.category === cat);
 

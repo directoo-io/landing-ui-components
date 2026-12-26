@@ -1,128 +1,83 @@
-# Landing UI Component Library
+# @directoo/landing-ui-components
 
-Standalone GitHub-hosted ESM UI component library for multi-tenant landing pages. Each component is bundled as an independent ES module (`dist/<component-id>/<version>/index.js`) with a JSON schema manifest (`manifest.json`) and indexed in `dist/registry.json` so host applications (such as `dynamic-themes-app`) can load components on demand at runtime without rebuilding.
-
----
-
-## How to Use
-
-### 1. Share the Host React Singleton (Required)
-
-Every component in `dist/` is built with `react`, `react-dom`, and `react/jsx-runtime` marked as **external**. Your host app must expose its React singletons and map them with an HTML `<script type="importmap">`:
-
-In `index.html`:
-
-```html
-<script type="importmap">
-  {
-    "imports": {
-      "react": "data:text/javascript,const R=window.__PLATFORM_REACT__;export default R;export const {useState,useEffect,useMemo,useCallback,useRef,useContext,createContext,Fragment,Suspense,lazy,forwardRef,memo,createElement,cloneElement,Children}=R;",
-      "react-dom": "data:text/javascript,const D=window.__PLATFORM_REACT_DOM__;export default D;export const {createPortal,flushSync}=D;",
-      "react/jsx-runtime": "data:text/javascript,const J=window.__PLATFORM_JSX_RUNTIME__;export const {jsx,jsxs,Fragment}=J;"
-    }
-  }
-</script>
-```
-
-In your app entry (`src/main.tsx`):
-
-```ts
-import React from 'react';
-import * as ReactDOM from 'react-dom';
-import * as jsxRuntime from 'react/jsx-runtime';
-
-const globalAny = window as unknown as Record<string, unknown>;
-globalAny.__PLATFORM_REACT__ = React;
-globalAny.__PLATFORM_REACT_DOM__ = ReactDOM;
-globalAny.__PLATFORM_JSX_RUNTIME__ = jsxRuntime;
-```
+Reusable React UI component library for landing page websites, with both an **npm/GitHub library build (`lib/`)** and a **CDN ESM build (`dist/`)** for `dynamic-themes-app`.
 
 ---
 
-### 2. Load Components with `GitHubComponentLoader` (`@platform/component-sdk`)
+## 1. Installation (Build-Time — Recommended for Fastest Page Loads)
 
-```ts
-import { GitHubComponentLoader } from '@platform/component-sdk';
-
-const loader = new GitHubComponentLoader({
-  repoBaseUrl: 'https://cdn.jsdelivr.net/gh/directoo-io/landing-ui-components@v1.3.0/dist',
-});
-
-// List all available components and their propsSchema/defaultProps
-const catalog = await loader.listCatalog();
-
-// Load a specific component by ID and version
-const { Component, manifest } = await loader.loadComponent('antera-hero', '1.0.0');
+```bash
+npm install @directoo/landing-ui-components
 ```
 
-Render it in React:
+Or install directly from GitHub:
+
+```bash
+npm install git+https://github.com/directoo-io/landing-ui-components.git#main
+```
+
+### Quick Start
+
+Import default CSS tokens once in your app entry (optional if using `<ThemeProvider>`), then import components from the root package or tree-shakeable subpath exports:
 
 ```tsx
-<Component {...manifest.defaultProps} />
+import '@directoo/landing-ui-components/tokens.css';
+import {
+  ThemeProvider,
+  AnteraHeader,
+  AnteraHero,
+  AcetAuroraHero,
+  CtaBanner,
+} from '@directoo/landing-ui-components';
+
+export function LandingPage() {
+  return (
+    <ThemeProvider theme="antera" tokens={{ primary: '#1c4b27' }}>
+      <AnteraHeader brandName="My Restaurant" />
+      <AnteraHero headline="Crafted Fresh Daily" />
+      <AcetAuroraHero headline="Evenings under the stars" />
+      <CtaBanner title="Book a Table" buttonLabel="Reserve" buttonUrl="#book" />
+    </ThemeProvider>
+  );
+}
 ```
 
----
+### Subpath Imports
 
-### 3. Direct CDN / ESM Usage (Without `@platform/component-sdk`)
-
-You can also fetch the catalog and dynamically `import()` any component directly from jsDelivr:
-
-```ts
-const BASE_URL = 'https://cdn.jsdelivr.net/gh/directoo-io/landing-ui-components@v1.3.0/dist';
-
-// 1. Fetch component catalog
-const registry = await fetch(`${BASE_URL}/registry.json`).then((r) => r.json());
-
-// 2. Dynamically import a component bundle
-const mod = await import(`${BASE_URL}/cta-banner/1.0.0/index.js`);
-const CtaBanner = mod.default;
-```
-
-> **Note:** Versioned tags (e.g. `@v1.3.0`) are recommended in production so jsDelivr serves immutable cached bundles.
+- `@directoo/landing-ui-components/themes/antera`
+- `@directoo/landing-ui-components/themes/saffron-ember`
+- `@directoo/landing-ui-components/themes/kalingapatnam`
+- `@directoo/landing-ui-components/themes/le-tosoro`
+- `@directoo/landing-ui-components/themes/seadock`
+- `@directoo/landing-ui-components/themes/maryadaramanna`
+- `@directoo/landing-ui-components/themes/refined-one`
+- `@directoo/landing-ui-components/effects`
+- `@directoo/landing-ui-components/sections`
+- `@directoo/landing-ui-components/tokens.css`
 
 ---
 
-## Theming & CSS Variables
+## 2. Runtime CDN ESM Usage (Dynamic Loading via `dist/`)
 
-Components consume semantic CSS custom properties so any tenant theme applies automatically:
+Each component is also built as an independent ES module (`dist/<component-id>/<version>/index.js`) with `dist/registry.json` for on-demand loading via `@platform/component-sdk`'s `GitHubComponentLoader`.
 
-- `--brand-primary`
-- `--brand-surface`
-- `--font-heading`
-- `--radius-card`
-
-Define these variables on your root or section wrapper (for example via `@platform/theme-engine`'s `ThemeRoot` / `SectionLayoutWrapper`) to style all loaded components consistently.
+1. Map `react`, `react-dom`, and `react/jsx-runtime` in your HTML `<script type="importmap">` to `window.__PLATFORM_REACT__`, `window.__PLATFORM_REACT_DOM__`, and `window.__PLATFORM_JSX_RUNTIME__`.
+2. Point `GitHubComponentLoader` at `https://cdn.jsdelivr.net/gh/directoo-io/landing-ui-components@v1.3.0/dist` (or dynamically `import()` any `dist/<component-id>/<version>/index.js`).
 
 ---
 
-## Repository Structure
+## Builds & Publishing
 
-```text
-├── src/
-│   ├── components/
-│   │   └── <component-id>/
-│   │       ├── manifest.json   # Component ID, version, category, propsSchema, defaultProps
-│   │       └── index.tsx       # React component (default export)
-│   └── shared/                 # Shared utilities/helpers
-├── scripts/
-│   └── build-library.mjs       # esbuild bundler + registry.json generator
-└── dist/
-    ├── registry.json           # Generated catalog of all built components
-    └── <component-id>/<version>/
-        ├── index.js            # Minified ESM bundle (+ index.js.map)
-        └── manifest.json       # Compiled manifest with resolved entry path
-```
+- **NPM Library Build (`lib/`):** `npm run build:lib` — builds ESM, CJS, TypeScript `.d.ts` declarations, and `tokens.css` into `lib/`.
+- **CDN Component Build (`dist/`):** `npm run build` — generates `dist/<component-id>/<version>/index.js` and `dist/registry.json`.
+- **Build Everything:** `npm run build:all` — runs both `build:lib` and `build`.
+- **Publish Publicly to npm:** `npm publish --access public`
 
 ---
 
-## Adding & Building a New Component
+## Adding a New Component
 
-1. Create a folder under `src/components/<component-id>/` with `manifest.json` and `index.tsx` (with a `default` React component export).
-2. Use semantic CSS variables (`var(--brand-primary)`, `var(--brand-surface)`, `var(--font-heading)`, `var(--radius-card)`) rather than hardcoded theme colors.
-3. Install dependencies and build:
-   ```bash
-   npm install
-   npm run build
-   ```
-   This runs `node scripts/build-library.mjs`, generating `dist/<component-id>/<version>/index.js` and updating `dist/registry.json`.
-4. Commit the updated `src/` and `dist/` files, push to `main`, and create a new version tag (e.g., `v1.3.1`) for CDN consumption.
+1. Create a folder under `src/components/<component-id>/` with `manifest.json` and `index.tsx`.
+2. Consume semantic CSS variables (`var(--brand-primary)`, `var(--brand-surface)`, `var(--font-heading)`, `var(--radius-card)`) so any tenant theme applies automatically.
+3. Re-export it from `src/entries/` (or `src/index.ts`) for the npm library build.
+4. Run `npm run build:all`, commit (`src/`, `lib/`, and `dist/`), and push.

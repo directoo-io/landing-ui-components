@@ -1,0 +1,20 @@
+/* Default design tokens for @directoo/landing-ui-components.
+ * Override any variable on :root or via <ThemeProvider tokens={{ ... }}>.
+ */
+:root {
+  --brand-bg: #fdfaf3;
+  --brand-surface: #ffffff;
+  --brand-primary: #1c4b27;
+  --brand-accent: #c9a227;
+  --brand-text: #1e1814;
+  --brand-muted: #6b5e54;
+
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-card: 16px;
+  --radius-button: 9999px;
+
+  --section-container-max-width: 1200px;
+}

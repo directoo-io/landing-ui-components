@@ -1,19 +1,91 @@
 {
-  "name": "landing-ui-component-library",
-  "version": "1.0.0",
-  "private": true,
+  "name": "@directoo/landing-ui-components",
+  "version": "1.3.0",
+  "private": false,
   "type": "module",
-  "description": "Standalone GitHub-hosted ESM UI Component Library for the Multi-Tenant No-Code Landing Page Platform.",
+  "description": "Reusable React UI component library for landing page websites, with a separate CDN ESM build for dynamic-themes-app.",
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "./lib/index.cjs",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "files": [
+    "lib",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js",
+      "require": "./lib/index.cjs"
+    },
+    "./effects": {
+      "types": "./lib/entries/effects.d.ts",
+      "import": "./lib/entries/effects.js",
+      "require": "./lib/entries/effects.cjs"
+    },
+    "./sections": {
+      "types": "./lib/entries/sections.d.ts",
+      "import": "./lib/entries/sections.js",
+      "require": "./lib/entries/sections.cjs"
+    },
+    "./themes/antera": {
+      "types": "./lib/entries/themes/antera.d.ts",
+      "import": "./lib/entries/themes/antera.js",
+      "require": "./lib/entries/themes/antera.cjs"
+    },
+    "./themes/saffron-ember": {
+      "types": "./lib/entries/themes/saffron-ember.d.ts",
+      "import": "./lib/entries/themes/saffron-ember.js",
+      "require": "./lib/entries/themes/saffron-ember.cjs"
+    },
+    "./themes/kalingapatnam": {
+      "types": "./lib/entries/themes/kalingapatnam.d.ts",
+      "import": "./lib/entries/themes/kalingapatnam.js",
+      "require": "./lib/entries/themes/kalingapatnam.cjs"
+    },
+    "./themes/le-tosoro": {
+      "types": "./lib/entries/themes/le-tosoro.d.ts",
+      "import": "./lib/entries/themes/le-tosoro.js",
+      "require": "./lib/entries/themes/le-tosoro.cjs"
+    },
+    "./themes/seadock": {
+      "types": "./lib/entries/themes/seadock.d.ts",
+      "import": "./lib/entries/themes/seadock.js",
+      "require": "./lib/entries/themes/seadock.cjs"
+    },
+    "./themes/maryadaramanna": {
+      "types": "./lib/entries/themes/maryadaramanna.d.ts",
+      "import": "./lib/entries/themes/maryadaramanna.js",
+      "require": "./lib/entries/themes/maryadaramanna.cjs"
+    },
+    "./themes/refined-one": {
+      "types": "./lib/entries/themes/refined-one.d.ts",
+      "import": "./lib/entries/themes/refined-one.js",
+      "require": "./lib/entries/themes/refined-one.cjs"
+    },
+    "./tokens.css": "./lib/tokens.css",
+    "./package.json": "./package.json"
+  },
   "scripts": {
-    "build": "node scripts/build-library.mjs"
+    "build": "node scripts/build-library.mjs",
+    "build:lib": "node scripts/build-npm-lib.mjs",
+    "build:all": "npm run build:lib && npm run build"
   },
   "peerDependencies": {
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0"
   },
   "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
     "esbuild": "^0.25.0",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "typescript": "~6.0.2"
   }
 }
