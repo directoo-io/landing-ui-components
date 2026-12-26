@@ -18,10 +18,10 @@ npm install git+https://github.com/directoo-io/landing-ui-components.git#main
 
 ### Quick Start
 
-Import default CSS tokens once in your app entry (optional if using `<ThemeProvider>`), then import components from the root package or tree-shakeable subpath exports:
+Import default root styles once in your app entry (optional if using `<ThemeProvider>`), then import components from the root package or tree-shakeable subpath exports:
 
 ```tsx
-import '@directoo/landing-ui-components/tokens.css';
+import '@directoo/landing-ui-components/root-styles.css';
 import {
   ThemeProvider,
   AnteraHeader,
@@ -32,7 +32,7 @@ import {
 
 export function LandingPage() {
   return (
-    <ThemeProvider theme="antera" tokens={{ primary: '#1c4b27' }}>
+    <ThemeProvider theme="antera" rootStyles={{ primary: '#1c4b27' }}>
       <AnteraHeader brandName="My Restaurant" />
       <AnteraHero headline="Crafted Fresh Daily" />
       <AcetAuroraHero headline="Evenings under the stars" />
@@ -53,7 +53,7 @@ export function LandingPage() {
 - `@directoo/landing-ui-components/themes/refined-one`
 - `@directoo/landing-ui-components/effects`
 - `@directoo/landing-ui-components/sections`
-- `@directoo/landing-ui-components/tokens.css`
+- `@directoo/landing-ui-components/root-styles.css`
 
 ---
 

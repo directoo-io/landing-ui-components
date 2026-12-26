@@ -2,6 +2,7 @@ export {
   ThemeProvider,
   type ThemePresetId,
   type ThemeProviderProps,
+  type ThemeRootStyles,
   type ThemeTokenOverrides,
 } from './shared/ThemeProvider';
 export {

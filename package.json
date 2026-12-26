@@ -68,7 +68,8 @@
       "import": "./lib/entries/themes/refined-one.js",
       "require": "./lib/entries/themes/refined-one.cjs"
     },
-    "./tokens.css": "./lib/tokens.css",
+    "./root-styles.css": "./lib/root-styles.css",
+    "./tokens.css": "./lib/root-styles.css",
     "./package.json": "./package.json"
   },
   "scripts": {

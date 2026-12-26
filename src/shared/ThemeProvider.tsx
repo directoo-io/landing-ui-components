@@ -10,7 +10,7 @@ export type ThemePresetId =
   | 'maryadaramanna'
   | 'refined-one';
 
-export interface ThemeTokenOverrides {
+export interface ThemeRootStyles {
   bg?: string;
   surface?: string;
   primary?: string;
@@ -24,11 +24,16 @@ export interface ThemeTokenOverrides {
   containerMaxWidth?: string;
 }
 
+/** @deprecated Use `ThemeRootStyles` instead. */
+export type ThemeTokenOverrides = ThemeRootStyles;
+
 export interface ThemeProviderProps {
   /** Named preset from THEME_PRESETS (defaults to 'antera'). */
   theme?: ThemePresetId | (string & {});
-  /** Optional token overrides merged on top of the selected preset. */
-  tokens?: ThemeTokenOverrides;
+  /** Optional root style overrides merged on top of the selected preset. */
+  rootStyles?: ThemeRootStyles;
+  /** @deprecated Use `rootStyles` instead. */
+  tokens?: ThemeRootStyles;
   /** Wrapper element tag (defaults to 'div'). */
   as?: 'div' | 'main' | 'section';
   className?: string;
@@ -42,6 +47,7 @@ export interface ThemeProviderProps {
  */
 export function ThemeProvider({
   theme = 'antera',
+  rootStyles,
   tokens,
   as: Tag = 'div',
   className,
@@ -49,20 +55,21 @@ export function ThemeProvider({
   children,
 }: ThemeProviderProps): React.ReactElement {
   const preset = THEME_PRESETS[theme] ?? THEME_PRESETS.antera;
+  const overrides = rootStyles ?? tokens;
 
   const cssVars: Record<string, string> = {
-    '--brand-bg': tokens?.bg ?? preset.bg,
-    '--brand-surface': tokens?.surface ?? preset.surface,
-    '--brand-primary': tokens?.primary ?? preset.primary,
-    '--brand-accent': tokens?.accent ?? preset.accent,
-    '--brand-text': tokens?.text ?? preset.text,
-    '--brand-muted': tokens?.muted ?? preset.muted,
-    '--font-heading': tokens?.fontHeading ?? preset.fontHeading,
-    '--font-display': tokens?.fontHeading ?? preset.fontHeading,
-    '--font-body': tokens?.fontBody ?? preset.fontBody,
-    '--radius-card': tokens?.radiusCard ?? '16px',
-    '--radius-button': tokens?.radiusButton ?? '9999px',
-    '--section-container-max-width': tokens?.containerMaxWidth ?? '1200px',
+    '--brand-bg': overrides?.bg ?? preset.bg,
+    '--brand-surface': overrides?.surface ?? preset.surface,
+    '--brand-primary': overrides?.primary ?? preset.primary,
+    '--brand-accent': overrides?.accent ?? preset.accent,
+    '--brand-text': overrides?.text ?? preset.text,
+    '--brand-muted': overrides?.muted ?? preset.muted,
+    '--font-heading': overrides?.fontHeading ?? preset.fontHeading,
+    '--font-display': overrides?.fontHeading ?? preset.fontHeading,
+    '--font-body': overrides?.fontBody ?? preset.fontBody,
+    '--radius-card': overrides?.radiusCard ?? '16px',
+    '--radius-button': overrides?.radiusButton ?? '9999px',
+    '--section-container-max-width': overrides?.containerMaxWidth ?? '1200px',
   };
 
   return (

@@ -1,4 +1,4 @@
-export { ThemeProvider, type ThemePresetId, type ThemeProviderProps, type ThemeTokenOverrides, } from './shared/ThemeProvider';
+export { ThemeProvider, type ThemePresetId, type ThemeProviderProps, type ThemeRootStyles, type ThemeTokenOverrides, } from './shared/ThemeProvider';
 export { THEME_PRESETS, ThemedFooter, ThemedHeader, ThemedHero, ThemedMenu, ThemedTestimonials, ThemedWhyUs, type ThemePresetSpec, } from './shared/themePresets';
 export * from './entries/effects';
 export * from './entries/sections';

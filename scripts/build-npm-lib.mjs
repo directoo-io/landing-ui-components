@@ -50,8 +50,8 @@ await esbuild.build({
   outExtension: { '.js': '.cjs' },
 });
 
-// 3. Copy tokens.css
-fs.copyFileSync(path.join(srcDir, 'tokens.css'), path.join(libDir, 'tokens.css'));
+// 3. Copy root-styles.css
+fs.copyFileSync(path.join(srcDir, 'root-styles.css'), path.join(libDir, 'root-styles.css'));
 
 // 4. Generate TypeScript declarations (.d.ts)
 execSync('npx tsc -p tsconfig.lib.json', { cwd: rootDir, stdio: 'inherit' });

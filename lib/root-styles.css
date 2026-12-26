@@ -1,5 +1,5 @@
-/* Default design tokens for @directoo/landing-ui-components.
- * Override any variable on :root or via <ThemeProvider tokens={{ ... }}>.
+/* Default root styles and CSS variables for @directoo/landing-ui-components.
+ * Override any variable on :root or via <ThemeProvider rootStyles={{ ... }}>.
  */
 :root {
   --brand-bg: #fdfaf3;
